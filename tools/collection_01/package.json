@@ -1,0 +1,11 @@
+{
+  "name": "aurbrune-collection-01-build",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build_collection.mjs",
+    "validate": "node validate_collection.mjs",
+    "test": "npm run build && npm run validate"
+  }
+}

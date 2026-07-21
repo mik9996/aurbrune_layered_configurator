@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "masterBrand": "AURBRUNE",
+  "defaultCollection": "brune-01",
+  "collections": [
+    {
+      "slug": "brune-01",
+      "number": "01",
+      "name": "BRUNE",
+      "subtitle": "Quiet Monumentality",
+      "title": "Тихая монументальность",
+      "status": "published",
+      "statusLabel": "Коллекция доступна",
+      "year": "2026",
+      "collectionId": "FUR-AUR-COL01",
+      "manifest": "/collections/collection_01/manifest.json",
+      "configurator": "/configurator/brune-01/",
+      "hero": "/media/collection_01/living.webp",
+      "productCount": 9,
+      "sceneCount": 7,
+      "materials": ["Орех", "Латунь", "Мрамор"],
+      "description": "Архитектурная коллекция о равновесии тёплого дерева, патинированного металла и спокойной массы камня.",
+      "products": [
+        {"id":"AUR-SID-01-R1","name":"Буфет","category":"Хранение","image":"/media/catalog/AUR-SID-01-R1-720.webp","image2x":"/media/catalog/AUR-SID-01-R1-1440.webp","image2xWidth":1440},
+        {"id":"AUR-COF-01","name":"Журнальный стол","category":"Гостиная","image":"/media/catalog/AUR-COF-01-720.webp","image2x":"/media/catalog/AUR-COF-01-1440.webp","image2xWidth":1440},
+        {"id":"AUR-SHL-01","name":"Стеллаж","category":"Хранение","image":"/media/catalog/AUR-SHL-01-720.webp","image2x":"/media/catalog/AUR-SHL-01-1024.webp","image2xWidth":1024},
+        {"id":"AUR-CNS-01","name":"Консоль","category":"Интерьер","image":"/media/catalog/AUR-CNS-01-720.webp","image2x":"/media/catalog/AUR-CNS-01-1440.webp","image2xWidth":1440},
+        {"id":"AUR-BED-01","name":"Кровать","category":"Спальня","image":"/media/catalog/AUR-BED-01-720.webp","image2x":"/media/catalog/AUR-BED-01-1440.webp","image2xWidth":1440},
+        {"id":"AUR-BST-01","name":"Прикроватные тумбы","category":"Спальня","image":"/media/catalog/AUR-BST-01-720.webp","image2x":"/media/catalog/AUR-BST-01-1440.webp","image2xWidth":1440},
+        {"id":"AUR-SDT-01-RF","name":"Приставной столик","category":"Гостиная","image":"/media/catalog/AUR-SDT-01-RF-720.webp","image2x":"/media/catalog/AUR-SDT-01-RF-1440.webp","image2xWidth":1440},
+        {"id":"AUR-DIN-TBL-01","name":"Обеденный стол","category":"Столовая","image":"/media/catalog/AUR-DIN-TBL-01-720.webp","image2x":"/media/catalog/AUR-DIN-TBL-01-1440.webp","image2xWidth":1440},
+        {"id":"AUR-DIN-CHR-01","name":"Обеденный стул","category":"Столовая","image":"/media/catalog/AUR-DIN-CHR-01-720.webp","image2x":"/media/catalog/AUR-DIN-CHR-01-1440.webp","image2xWidth":1440}
+      ]
+    },
+    {
+      "slug": "brass-02",
+      "number": "02",
+      "name": "BRASS",
+      "subtitle": "Living Alloy",
+      "title": "Живой сплав",
+      "status": "in-development",
+      "statusLabel": "В разработке",
+      "year": "2026",
+      "productCount": 0,
+      "sceneCount": 0,
+      "materials": ["Латунь", "Медь", "Чеканка"],
+      "description": "Экспериментальная линия о пластичности металла, ручной фактуре и свете, меняющемся на поверхности.",
+      "hero": "/media/collection_01/brass-study.webp"
+    },
+    {
+      "slug": "nocte-03",
+      "number": "03",
+      "name": "NOCTE",
+      "subtitle": "Dark Geometry",
+      "title": "Тёмная геометрия",
+      "status": "research",
+      "statusLabel": "Исследование",
+      "year": "2027",
+      "productCount": 0,
+      "sceneCount": 0,
+      "materials": ["Чёрная эмаль", "Сталь", "Камень"],
+      "description": "Будущая коллекция с более графичной пластикой, глубокими тенями и точными металлическими линиями.",
+      "hero": "/media/collection_01/nocte-study.webp"
+    }
+  ]
+}

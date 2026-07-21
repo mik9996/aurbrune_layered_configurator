@@ -1,0 +1,13 @@
+{
+  "name": "aurbrune-layer-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build_layers.mjs",
+    "validate": "node validate_layers.mjs",
+    "build:validate": "npm run build && npm run validate"
+  },
+  "dependencies": {
+    "sharp": "0.34.3"
+  }
+}

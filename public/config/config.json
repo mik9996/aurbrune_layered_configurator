@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0.0",
+  "product": {"id":"AUR-SID-01-R1","name":"Буфет AURBRUNE","dimensions":"1850 × 480 × 760 мм"},
+  "manifestUrl": "/layers/manifest.json",
+  "fallbackImage": "/fallback/beauty.png",
+  "optionGroups": {
+    "BODY": [
+      {"code":"B01","label":"Орех, матовый"},{"code":"B02","label":"Дуб, матовый"},{"code":"B03","label":"Эмаль белая"},{"code":"B04","label":"Эмаль оливковая"},{"code":"B05","label":"Эмаль чёрная"}
+    ],
+    "METAL": [
+      {"code":"M01","label":"Нержавеющая сталь · шлифовка"},{"code":"M02","label":"Нержавеющая сталь · полировка"},{"code":"M03","label":"Нержавеющая сталь · Cloud","disabled":true,"note":"До утверждения образца SS-04"},{"code":"M04","label":"Латунь · шлифовка"},{"code":"M05","label":"Латунь · полировка"},{"code":"M06","label":"Латунь · патина"},{"code":"M07","label":"Медь · шлифовка"},{"code":"M08","label":"Медь · полировка"},{"code":"M09","label":"Медь · патина"}
+    ],
+    "STONE": [
+      {"code":"S01","label":"Белый мрамор · 20 мм"},{"code":"S02","label":"Чёрный мрамор · 20 мм"}
+    ],
+    "HANDLE_GEOMETRY": [
+      {"code":"H0","label":"Без видимых ручек"},{"code":"HR","label":"Круглые разделённые"},{"code":"HB","label":"Парные скобы"}
+    ],
+    "HANDLE_FINISH": [
+      {"code":"HF00","label":"Не применяется"},{"code":"HF01","label":"Нержавеющая сталь · шлифовка"},{"code":"HF02","label":"Нержавеющая сталь · полировка"},{"code":"HF03","label":"Нержавеющая сталь · Cloud","disabled":true,"note":"До утверждения образца SS-04"},{"code":"HF04","label":"Латунь · шлифовка"},{"code":"HF05","label":"Латунь · полировка"},{"code":"HF06","label":"Латунь · патина"},{"code":"HF07","label":"Медь · шлифовка"},{"code":"HF08","label":"Медь · полировка"},{"code":"HF09","label":"Медь · патина"}
+    ]
+  },
+  "presets": {
+    "P01":{"name":"Signature Patina","body":"B01","metal":"M06","stone":"S02","handleGeometry":"HR","handleFinish":"HF06"},
+    "P02":{"name":"Quiet Walnut","body":"B01","metal":"M04","stone":"S02","handleGeometry":"H0","handleFinish":"HF00"},
+    "P03":{"name":"Formal Walnut","body":"B01","metal":"M05","stone":"S01","handleGeometry":"HB","handleFinish":"HF05"},
+    "P04":{"name":"Light Oak Steel","body":"B02","metal":"M01","stone":"S01","handleGeometry":"HB","handleFinish":"HF01"},
+    "P05":{"name":"Graphic Oak","body":"B02","metal":"M02","stone":"S02","handleGeometry":"H0","handleFinish":"HF00"},
+    "P06":{"name":"Aged Copper Oak","body":"B02","metal":"M09","stone":"S02","handleGeometry":"HR","handleFinish":"HF09"},
+    "P07":{"name":"White Copper","body":"B03","metal":"M08","stone":"S01","handleGeometry":"H0","handleFinish":"HF00"},
+    "P08":{"name":"Monochrome Contrast","body":"B03","metal":"M02","stone":"S02","handleGeometry":"HB","handleFinish":"HF02"},
+    "P09":{"name":"Olive Heritage","body":"B04","metal":"M06","stone":"S02","handleGeometry":"HR","handleFinish":"HF06"},
+    "P10":{"name":"Olive Copper Line","body":"B04","metal":"M07","stone":"S01","handleGeometry":"HB","handleFinish":"HF07"},
+    "P11":{"name":"Black Brass","body":"B05","metal":"M05","stone":"S01","handleGeometry":"HR","handleFinish":"HF05"},
+    "P12":{"name":"Black Aged Copper","body":"B05","metal":"M09","stone":"S02","handleGeometry":"H0","handleFinish":"HF00"}
+  },
+  "defaultPreset":"P01",
+  "integration":{"allowedParentOrigins":[]}
+}

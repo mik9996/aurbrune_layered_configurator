@@ -1,0 +1,2146 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatorVersion": "1.0.0",
+  "productId": "AUR-SID-01-R1",
+  "status": "VISUAL_PILOT_NOT_FOR_PRODUCTION_DIMENSIONS",
+  "canvas": {
+    "width": 1536,
+    "height": 1024,
+    "colorSpace": "sRGB",
+    "format": "PNG_RGBA"
+  },
+  "registration": {
+    "mode": "PIXEL_LOCKED",
+    "x": 0,
+    "y": 0,
+    "scale": 1,
+    "rotationDeg": 0
+  },
+  "sourceHashes": {
+    "H0": {
+      "file": "01_sideboard.png",
+      "sha256": "332299ea1c78e68c63f4b6ec99c9466efcc71cedcd8cfe85ef69a7e40884eedc"
+    },
+    "HR": {
+      "file": "01a_sideboard_round_split_handle.png",
+      "sha256": "5ab78aabfc5aa633d97ed84bed56cd1a9f7e2dc6c6856f2e650fc2222be900a9"
+    },
+    "HB": {
+      "file": "01b_sideboard_bridge_handles.png",
+      "sha256": "3913a98c5c1b25e4bd5e151f20fc70a2e31d66211179ef117ccb5b4d5942e7ab"
+    },
+    "INTERIOR": {
+      "file": "05_sideboard_interior.png",
+      "sha256": "e93098c47184fdc063cd167db614f185744075dff172bf33e3ba31c2f18466c2"
+    }
+  },
+  "assets": {
+    "background": {
+      "src": "background.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8cdbde1406cc08281e375d2f6580c31c2ed10c022836ae74e3b5c8fd03e9d13a",
+      "role": "registered H0 photographic backplate and fallback"
+    },
+    "base": {
+      "src": "base.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "60a6e8581dc74b446311ba1ef2eaa9fb04432812135f1c9fdc1770a186e79389",
+      "role": "fixed seams, reveals and carcass edges"
+    }
+  },
+  "interiorAssets": {
+    "background": {
+      "src": "interior/background.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f196b4bb21f2edaf786426113aa867c9c48fe262dc826a5415184ac386d28c00",
+      "role": "registered interior H0 beauty backplate"
+    },
+    "base": {
+      "src": "interior/base.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b1c098b1a846afc9415c76a16807f360b96265541a42a9b55dddd1aff62aeba7",
+      "role": "fixed interior-scene seams, reveals and carcass edges"
+    }
+  },
+  "base": {
+    "src": "background.png",
+    "fixedOverlay": "base.png"
+  },
+  "order": [
+    "base",
+    "fixed",
+    "body",
+    "metal",
+    "stone",
+    "handles"
+  ],
+  "scenes": {
+    "SCN-PRODUCT-01": {
+      "background": "assets.background",
+      "base": "assets.base",
+      "zoneSet": "SCN-PRODUCT-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "STONE",
+        "HANDLE"
+      ]
+    },
+    "SCN-INTERIOR-01": {
+      "background": "interiorAssets.background",
+      "base": "interiorAssets.base",
+      "zoneSet": "SCN-INTERIOR-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "STONE",
+        "HANDLE"
+      ],
+      "interiorHandleStatus": "READY_PROJECTIVE_FRONT_PLANE_TRANSFER",
+      "supportedHandleGeometry": [
+        "H0",
+        "HR",
+        "HB"
+      ]
+    }
+  },
+  "zones": {
+    "BODY": {
+      "options": {
+        "B01": {
+          "src": "body/B01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "222eaa52986e6b0bf35fddf169092484f0390f35b87b7787bc413400e6e3772b",
+          "code": "B01",
+          "label": "Орех натуральный",
+          "enabled": true
+        },
+        "B02": {
+          "src": "body/B02.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "f0f6366332f13269a0f7a0d9ab1dcabdaf88957d5f12178717da3a5ae484f248",
+          "code": "B02",
+          "label": "Дуб натуральный",
+          "enabled": true
+        },
+        "B03": {
+          "src": "body/B03.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "9ad30af24b2422e35a38714ccc98aeb38643ef273f9e59a5878784a44587ef39",
+          "code": "B03",
+          "label": "Эмаль белая",
+          "enabled": true
+        },
+        "B04": {
+          "src": "body/B04.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "dae2c55191e51696a46b98f3be398e414d907ed433e9b2eb0d0580d2d9632245",
+          "code": "B04",
+          "label": "Эмаль оливковая",
+          "enabled": true
+        },
+        "B05": {
+          "src": "body/B05.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "26729646246fa164908fcfd1649c32a56a0a94058b87943b07a558b5b6e9140e",
+          "code": "B05",
+          "label": "Эмаль черная",
+          "enabled": true
+        }
+      },
+      "mask": "qa/masks/body.png"
+    },
+    "METAL": {
+      "options": {
+        "M01": {
+          "src": "metal/M01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "fee6f5ba8ad5a14575ef10a01b8e8cdd5c951df86b7f66bf699348be4f377def",
+          "code": "M01",
+          "label": "Нержавеющая сталь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M02": {
+          "src": "metal/M02.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "72ee039e7423c0434d45e2cfbe5199d5ecfe8e9b0ef97819d1f3baa838145319",
+          "code": "M02",
+          "label": "Нержавеющая сталь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M03": {
+          "src": "metal/M03.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "ac2af8288292f9981b9ae7a3fc09c26611ea27a07c97d40ffedf793339547732",
+          "code": "M03",
+          "label": "Нержавеющая сталь · Cloud",
+          "enabled": false,
+          "disabled": true,
+          "placeholder": true
+        },
+        "M04": {
+          "src": "metal/M04.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "3ba6860c76b191ccf01dd8c71b67aea0a70b8c57643f8d86ebb6d4ec0319a443",
+          "code": "M04",
+          "label": "Латунь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M05": {
+          "src": "metal/M05.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "5089432bb10d44a25565757f7f7a368bd81435225753e9c4981fbbd3f1245e75",
+          "code": "M05",
+          "label": "Латунь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M06": {
+          "src": "metal/M06.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "7041d104ca1698cb14844ee827efec1e355430a5d0d65bb5b49d8cd3643bcbab",
+          "code": "M06",
+          "label": "Латунь · патина",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M07": {
+          "src": "metal/M07.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "cec85b7dc59ef75695b20f67d616472a9596727cb171c3bc865387079247e5fc",
+          "code": "M07",
+          "label": "Медь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M08": {
+          "src": "metal/M08.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "fc27b97aa5fe0ab531fe100d922ef33166ab2db4a2b28317b4f1e956b52a124e",
+          "code": "M08",
+          "label": "Медь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        },
+        "M09": {
+          "src": "metal/M09.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "a890e2d44df0a7173f02ded5d1dfdc5385f20f5694d06f50f8e3ffa859c9a6a9",
+          "code": "M09",
+          "label": "Медь · патина",
+          "enabled": true,
+          "disabled": false,
+          "placeholder": false
+        }
+      },
+      "mask": "qa/masks/metal.png"
+    },
+    "STONE": {
+      "options": {
+        "S01": {
+          "src": "stone/S01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "21f74a55595818202d9e2677346a2618e2794658fab4f8586df798766eb22e05",
+          "code": "S01",
+          "label": "Мрамор белый · 20 мм",
+          "enabled": true,
+          "thicknessMm": 20
+        },
+        "S02": {
+          "src": "stone/S02.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "f6b03293aadbaddf2f14930daa6d7b8dc52ef907771ebaf6c95be207efdc5b1a",
+          "code": "S02",
+          "label": "Мрамор черный · 20 мм",
+          "enabled": true,
+          "thicknessMm": 20
+        }
+      },
+      "mask": "qa/masks/stone.png"
+    },
+    "HANDLE": {
+      "geometries": {
+        "H0": {
+          "label": "Push-to-open / без ручек",
+          "options": {
+            "HF00": {
+              "code": "HF00",
+              "label": "Нет видимой ручки",
+              "src": null,
+              "enabled": true
+            }
+          }
+        },
+        "HR": {
+          "label": "Круглая split-pair",
+          "options": {
+            "HF01": {
+              "src": "handles/HR/HF01.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "361de6fd71d4fbfc2da2fa16e4d4b923f121bdde60feaa60b1841cd1a5db13c8",
+              "code": "HF01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF02": {
+              "src": "handles/HR/HF02.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "00a1885943f518ceba26116d7b064622d61f523a519310b0337dcefcf42d07ef",
+              "code": "HF02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF03": {
+              "src": "handles/HR/HF03.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "f3da591e2265ed8524440c9126e98a84c173cdf17c947d12347e7e84207eea67",
+              "code": "HF03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "placeholder": true
+            },
+            "HF04": {
+              "src": "handles/HR/HF04.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "1b89b4f637a6f185be14a0c2eb46ed937b81fbf9c81d5df653e00f372efecc11",
+              "code": "HF04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF05": {
+              "src": "handles/HR/HF05.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "2373410ffcd878f6eb9d5b2344f2dfffc295ebd5b18ab4082bf228daef6ce9de",
+              "code": "HF05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF06": {
+              "src": "handles/HR/HF06.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "c73ba4a147e37c79f5554f33d1e252702c9730eaf09d2d21f09e1268c22eee5e",
+              "code": "HF06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF07": {
+              "src": "handles/HR/HF07.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "26333def69e8e074e8d12133e5c66af09e008bee78f32b8ae23b9b220d689da4",
+              "code": "HF07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF08": {
+              "src": "handles/HR/HF08.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "c204e3a108ef1a3f155e690fd0ed8b8607ff5763867e40f4505ac749a3954daa",
+              "code": "HF08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF09": {
+              "src": "handles/HR/HF09.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "ee03904016388fcaa6de9b82e2cd90254ee7f551b64e77bb974deb7b84013ed4",
+              "code": "HF09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            }
+          },
+          "extraction": {
+            "source": "01a_sideboard_round_split_handle.png",
+            "roi": {
+              "x0": 620,
+              "y0": 390,
+              "x1": 840,
+              "y1": 660
+            },
+            "threshold": 16,
+            "selectedComponentSizes": [
+              13962
+            ]
+          }
+        },
+        "HB": {
+          "label": "Парные скобы",
+          "options": {
+            "HF01": {
+              "src": "handles/HB/HF01.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "23c1e8ed8b5a146851eb298ff05978bedbcb5de08f3ac50439bd52260246d042",
+              "code": "HF01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF02": {
+              "src": "handles/HB/HF02.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "da83855f036489bbd1d580ef78f970cb61a9ecc9fe997294e91c0d9df5ba77e5",
+              "code": "HF02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF03": {
+              "src": "handles/HB/HF03.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "fc5f077692ef761453deef7df55d1c972781a565d4848cb1f336be8fd4128958",
+              "code": "HF03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "placeholder": true
+            },
+            "HF04": {
+              "src": "handles/HB/HF04.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "04ce8e1146bd9beef230df768dde8d2ecdf09846325ff3057ee25e6ae3e702c7",
+              "code": "HF04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF05": {
+              "src": "handles/HB/HF05.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "74f3680aeee3a8716759ad3ab85e8e2de0572bf2dc581184d5335662b6a5140f",
+              "code": "HF05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF06": {
+              "src": "handles/HB/HF06.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "c944ff8d66d2fdd5f9954b418b1405b626478e29cf4fc927a7d5e74e7dd4ca25",
+              "code": "HF06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF07": {
+              "src": "handles/HB/HF07.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "c0c9e8e5cdaf39218b44638e8aea19c1225b01b2823aca58f344b020bb04805a",
+              "code": "HF07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF08": {
+              "src": "handles/HB/HF08.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "50f3fecbdbb45521bc19b8d3cce10769c2c3e71b5cdfdf5d02b5a46c91667892",
+              "code": "HF08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            },
+            "HF09": {
+              "src": "handles/HB/HF09.png",
+              "width": 1536,
+              "height": 1024,
+              "sha256": "c28b841b9d053cbeeb3f76da972e019dbc0cc6dd0919dcdf50eb7da037af371c",
+              "code": "HF09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "placeholder": false
+            }
+          },
+          "extraction": {
+            "source": "01b_sideboard_bridge_handles.png",
+            "roi": {
+              "x0": 620,
+              "y0": 390,
+              "x1": 840,
+              "y1": 660
+            },
+            "threshold": 16,
+            "selectedComponentSizes": [
+              5942,
+              5215
+            ]
+          }
+        }
+      }
+    }
+  },
+  "zonesByScene": {
+    "SCN-PRODUCT-01": {
+      "BODY": {
+        "options": {
+          "B01": {
+            "src": "body/B01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "222eaa52986e6b0bf35fddf169092484f0390f35b87b7787bc413400e6e3772b",
+            "code": "B01",
+            "label": "Орех натуральный",
+            "enabled": true
+          },
+          "B02": {
+            "src": "body/B02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f0f6366332f13269a0f7a0d9ab1dcabdaf88957d5f12178717da3a5ae484f248",
+            "code": "B02",
+            "label": "Дуб натуральный",
+            "enabled": true
+          },
+          "B03": {
+            "src": "body/B03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "9ad30af24b2422e35a38714ccc98aeb38643ef273f9e59a5878784a44587ef39",
+            "code": "B03",
+            "label": "Эмаль белая",
+            "enabled": true
+          },
+          "B04": {
+            "src": "body/B04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "dae2c55191e51696a46b98f3be398e414d907ed433e9b2eb0d0580d2d9632245",
+            "code": "B04",
+            "label": "Эмаль оливковая",
+            "enabled": true
+          },
+          "B05": {
+            "src": "body/B05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "26729646246fa164908fcfd1649c32a56a0a94058b87943b07a558b5b6e9140e",
+            "code": "B05",
+            "label": "Эмаль черная",
+            "enabled": true
+          }
+        },
+        "mask": "qa/masks/body.png"
+      },
+      "METAL": {
+        "options": {
+          "M01": {
+            "src": "metal/M01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fee6f5ba8ad5a14575ef10a01b8e8cdd5c951df86b7f66bf699348be4f377def",
+            "code": "M01",
+            "label": "Нержавеющая сталь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M02": {
+            "src": "metal/M02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "72ee039e7423c0434d45e2cfbe5199d5ecfe8e9b0ef97819d1f3baa838145319",
+            "code": "M02",
+            "label": "Нержавеющая сталь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M03": {
+            "src": "metal/M03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ac2af8288292f9981b9ae7a3fc09c26611ea27a07c97d40ffedf793339547732",
+            "code": "M03",
+            "label": "Нержавеющая сталь · Cloud",
+            "enabled": false,
+            "disabled": true,
+            "placeholder": true
+          },
+          "M04": {
+            "src": "metal/M04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3ba6860c76b191ccf01dd8c71b67aea0a70b8c57643f8d86ebb6d4ec0319a443",
+            "code": "M04",
+            "label": "Латунь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M05": {
+            "src": "metal/M05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "5089432bb10d44a25565757f7f7a368bd81435225753e9c4981fbbd3f1245e75",
+            "code": "M05",
+            "label": "Латунь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M06": {
+            "src": "metal/M06.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "7041d104ca1698cb14844ee827efec1e355430a5d0d65bb5b49d8cd3643bcbab",
+            "code": "M06",
+            "label": "Латунь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M07": {
+            "src": "metal/M07.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "cec85b7dc59ef75695b20f67d616472a9596727cb171c3bc865387079247e5fc",
+            "code": "M07",
+            "label": "Медь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M08": {
+            "src": "metal/M08.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fc27b97aa5fe0ab531fe100d922ef33166ab2db4a2b28317b4f1e956b52a124e",
+            "code": "M08",
+            "label": "Медь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M09": {
+            "src": "metal/M09.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "a890e2d44df0a7173f02ded5d1dfdc5385f20f5694d06f50f8e3ffa859c9a6a9",
+            "code": "M09",
+            "label": "Медь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          }
+        },
+        "mask": "qa/masks/metal.png"
+      },
+      "STONE": {
+        "options": {
+          "S01": {
+            "src": "stone/S01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "21f74a55595818202d9e2677346a2618e2794658fab4f8586df798766eb22e05",
+            "code": "S01",
+            "label": "Мрамор белый · 20 мм",
+            "enabled": true,
+            "thicknessMm": 20
+          },
+          "S02": {
+            "src": "stone/S02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f6b03293aadbaddf2f14930daa6d7b8dc52ef907771ebaf6c95be207efdc5b1a",
+            "code": "S02",
+            "label": "Мрамор черный · 20 мм",
+            "enabled": true,
+            "thicknessMm": 20
+          }
+        },
+        "mask": "qa/masks/stone.png"
+      },
+      "HANDLE": {
+        "geometries": {
+          "H0": {
+            "label": "Push-to-open / без ручек",
+            "options": {
+              "HF00": {
+                "code": "HF00",
+                "label": "Нет видимой ручки",
+                "src": null,
+                "enabled": true
+              }
+            }
+          },
+          "HR": {
+            "label": "Круглая split-pair",
+            "options": {
+              "HF01": {
+                "src": "handles/HR/HF01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "361de6fd71d4fbfc2da2fa16e4d4b923f121bdde60feaa60b1841cd1a5db13c8",
+                "code": "HF01",
+                "label": "Нержавеющая сталь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF02": {
+                "src": "handles/HR/HF02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "00a1885943f518ceba26116d7b064622d61f523a519310b0337dcefcf42d07ef",
+                "code": "HF02",
+                "label": "Нержавеющая сталь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF03": {
+                "src": "handles/HR/HF03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "f3da591e2265ed8524440c9126e98a84c173cdf17c947d12347e7e84207eea67",
+                "code": "HF03",
+                "label": "Нержавеющая сталь · Cloud",
+                "enabled": false,
+                "disabled": true,
+                "placeholder": true
+              },
+              "HF04": {
+                "src": "handles/HR/HF04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "1b89b4f637a6f185be14a0c2eb46ed937b81fbf9c81d5df653e00f372efecc11",
+                "code": "HF04",
+                "label": "Латунь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF05": {
+                "src": "handles/HR/HF05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "2373410ffcd878f6eb9d5b2344f2dfffc295ebd5b18ab4082bf228daef6ce9de",
+                "code": "HF05",
+                "label": "Латунь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF06": {
+                "src": "handles/HR/HF06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c73ba4a147e37c79f5554f33d1e252702c9730eaf09d2d21f09e1268c22eee5e",
+                "code": "HF06",
+                "label": "Латунь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF07": {
+                "src": "handles/HR/HF07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "26333def69e8e074e8d12133e5c66af09e008bee78f32b8ae23b9b220d689da4",
+                "code": "HF07",
+                "label": "Медь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF08": {
+                "src": "handles/HR/HF08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c204e3a108ef1a3f155e690fd0ed8b8607ff5763867e40f4505ac749a3954daa",
+                "code": "HF08",
+                "label": "Медь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF09": {
+                "src": "handles/HR/HF09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "ee03904016388fcaa6de9b82e2cd90254ee7f551b64e77bb974deb7b84013ed4",
+                "code": "HF09",
+                "label": "Медь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              }
+            },
+            "extraction": {
+              "source": "01a_sideboard_round_split_handle.png",
+              "roi": {
+                "x0": 620,
+                "y0": 390,
+                "x1": 840,
+                "y1": 660
+              },
+              "threshold": 16,
+              "selectedComponentSizes": [
+                13962
+              ]
+            }
+          },
+          "HB": {
+            "label": "Парные скобы",
+            "options": {
+              "HF01": {
+                "src": "handles/HB/HF01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "23c1e8ed8b5a146851eb298ff05978bedbcb5de08f3ac50439bd52260246d042",
+                "code": "HF01",
+                "label": "Нержавеющая сталь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF02": {
+                "src": "handles/HB/HF02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "da83855f036489bbd1d580ef78f970cb61a9ecc9fe997294e91c0d9df5ba77e5",
+                "code": "HF02",
+                "label": "Нержавеющая сталь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF03": {
+                "src": "handles/HB/HF03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fc5f077692ef761453deef7df55d1c972781a565d4848cb1f336be8fd4128958",
+                "code": "HF03",
+                "label": "Нержавеющая сталь · Cloud",
+                "enabled": false,
+                "disabled": true,
+                "placeholder": true
+              },
+              "HF04": {
+                "src": "handles/HB/HF04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "04ce8e1146bd9beef230df768dde8d2ecdf09846325ff3057ee25e6ae3e702c7",
+                "code": "HF04",
+                "label": "Латунь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF05": {
+                "src": "handles/HB/HF05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "74f3680aeee3a8716759ad3ab85e8e2de0572bf2dc581184d5335662b6a5140f",
+                "code": "HF05",
+                "label": "Латунь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF06": {
+                "src": "handles/HB/HF06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c944ff8d66d2fdd5f9954b418b1405b626478e29cf4fc927a7d5e74e7dd4ca25",
+                "code": "HF06",
+                "label": "Латунь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF07": {
+                "src": "handles/HB/HF07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c0c9e8e5cdaf39218b44638e8aea19c1225b01b2823aca58f344b020bb04805a",
+                "code": "HF07",
+                "label": "Медь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF08": {
+                "src": "handles/HB/HF08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "50f3fecbdbb45521bc19b8d3cce10769c2c3e71b5cdfdf5d02b5a46c91667892",
+                "code": "HF08",
+                "label": "Медь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF09": {
+                "src": "handles/HB/HF09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c28b841b9d053cbeeb3f76da972e019dbc0cc6dd0919dcdf50eb7da037af371c",
+                "code": "HF09",
+                "label": "Медь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              }
+            },
+            "extraction": {
+              "source": "01b_sideboard_bridge_handles.png",
+              "roi": {
+                "x0": 620,
+                "y0": 390,
+                "x1": 840,
+                "y1": 660
+              },
+              "threshold": 16,
+              "selectedComponentSizes": [
+                5942,
+                5215
+              ]
+            }
+          }
+        }
+      }
+    },
+    "SCN-INTERIOR-01": {
+      "BODY": {
+        "options": {
+          "B01": {
+            "src": "interior/body/B01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "5cd04726b5eaf663db2dab3b097a73434561b2437c52d656e7fa03a013d5febd",
+            "code": "B01",
+            "label": "Орех натуральный",
+            "enabled": true
+          },
+          "B02": {
+            "src": "interior/body/B02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d1407534f2b02993589912bbe6c349641036ac17a33f4991b53f87b8a22a399b",
+            "code": "B02",
+            "label": "Дуб натуральный",
+            "enabled": true
+          },
+          "B03": {
+            "src": "interior/body/B03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "cdc5b63910b7646c983d2f8da7038bc7ebf2dccbe3c5134e6b90599d0655982d",
+            "code": "B03",
+            "label": "Эмаль белая",
+            "enabled": true
+          },
+          "B04": {
+            "src": "interior/body/B04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "34017d4fbf4aeaaac8f131cb425bccdbe9cc0c7b700c46ec3367935a941c32e2",
+            "code": "B04",
+            "label": "Эмаль оливковая",
+            "enabled": true
+          },
+          "B05": {
+            "src": "interior/body/B05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c7a31c9c5a17ed74af7f552624f1df0918b50e334824a6c91678bc22f82b8d4b",
+            "code": "B05",
+            "label": "Эмаль черная",
+            "enabled": true
+          }
+        },
+        "mask": "qa/masks/interior_body.png"
+      },
+      "METAL": {
+        "options": {
+          "M01": {
+            "src": "interior/metal/M01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ed41892594ba059a9e4baf3cf81e5017d361dea53b1332c187450217d4ee91b5",
+            "code": "M01",
+            "label": "Нержавеющая сталь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M02": {
+            "src": "interior/metal/M02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "56e612cecf8673971ff75297c148f2ac2cd2cf9f04ae8638dbc954bd6306b6b1",
+            "code": "M02",
+            "label": "Нержавеющая сталь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M03": {
+            "src": "interior/metal/M03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "5c33e233cfa83c35379413d636658e1a408eb344b5144cbd5574103753f57b3d",
+            "code": "M03",
+            "label": "Нержавеющая сталь · Cloud",
+            "enabled": false,
+            "disabled": true,
+            "placeholder": true
+          },
+          "M04": {
+            "src": "interior/metal/M04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b7e31c3fe573d613308db20e9c12634b7872854e6d2d1c99923adc2e894ce6ff",
+            "code": "M04",
+            "label": "Латунь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M05": {
+            "src": "interior/metal/M05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1b89fd23cb8cd14e9330e4d9232ed2a0e542c832b5a49460b5b67bd5335107d7",
+            "code": "M05",
+            "label": "Латунь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M06": {
+            "src": "interior/metal/M06.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ecbd5031b6d21efdc83570f2401696140351c9987f3637e0a52130abc88fbe45",
+            "code": "M06",
+            "label": "Латунь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M07": {
+            "src": "interior/metal/M07.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3e7309aebbfb9130be40e878425584b33df3cc1e1786fe40eb19cb43b8aad58c",
+            "code": "M07",
+            "label": "Медь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M08": {
+            "src": "interior/metal/M08.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "567618477f915d463c2c2d90a4bd98115811123f5a99e99f81bb8dd37ac0fc12",
+            "code": "M08",
+            "label": "Медь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "M09": {
+            "src": "interior/metal/M09.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3b17983722b10febd8073544652bc4786e54b2107ae2c56e8822403d7bc5f925",
+            "code": "M09",
+            "label": "Медь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          }
+        },
+        "mask": "qa/masks/interior_metal.png"
+      },
+      "STONE": {
+        "options": {
+          "S01": {
+            "src": "interior/stone/S01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c9208f887f3640a394692c2e972c6716ea3c09e52721c33fc36d653a6fd02d65",
+            "code": "S01",
+            "label": "Мрамор белый · 20 мм",
+            "enabled": true,
+            "thicknessMm": 20
+          },
+          "S02": {
+            "src": "interior/stone/S02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "57f220d8bf42afe54d1bfcc8a1705d381f5bb9dd4b45ef13c35743de6b268f97",
+            "code": "S02",
+            "label": "Мрамор черный · 20 мм",
+            "enabled": true,
+            "thicknessMm": 20
+          }
+        },
+        "mask": "qa/masks/interior_stone.png"
+      },
+      "HANDLE": {
+        "status": "READY",
+        "geometries": {
+          "H0": {
+            "label": "Push-to-open / без ручек",
+            "options": {
+              "HF00": {
+                "code": "HF00",
+                "label": "Нет видимой ручки",
+                "src": null,
+                "enabled": true
+              }
+            }
+          },
+          "HR": {
+            "label": "Круглая split-pair",
+            "options": {
+              "HF01": {
+                "src": "interior/handles/HR/HF01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "0171b5db34548f9b036de184cfdaa41884ef761ebac0356f327319432d222421",
+                "code": "HF01",
+                "label": "Нержавеющая сталь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF02": {
+                "src": "interior/handles/HR/HF02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "4615d44b0ba3589f8e6d3125d0a8ff43d44387983fc9589f49f6af52685aebca",
+                "code": "HF02",
+                "label": "Нержавеющая сталь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF03": {
+                "src": "interior/handles/HR/HF03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "996a57f89f508737d21bb3958408c082fa4a2e34a4e795b61df5b02da3aef66d",
+                "code": "HF03",
+                "label": "Нержавеющая сталь · Cloud",
+                "enabled": false,
+                "disabled": true,
+                "placeholder": true
+              },
+              "HF04": {
+                "src": "interior/handles/HR/HF04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c396a130356c83950d42ac139d9d5ebbc1a52f8359d7574bbec846558dfb65aa",
+                "code": "HF04",
+                "label": "Латунь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF05": {
+                "src": "interior/handles/HR/HF05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "356bbf71b786c88746b35a1a779b814d379c269a61c8296671b2e6b23ad38777",
+                "code": "HF05",
+                "label": "Латунь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF06": {
+                "src": "interior/handles/HR/HF06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "41fd283e57e9ed1482b71684a6c8163bd64ebd4cc0450d9f29a8bcbbeefc0dfb",
+                "code": "HF06",
+                "label": "Латунь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF07": {
+                "src": "interior/handles/HR/HF07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "8e5d8c9005402bb1c07099e1bbee0d5ebfed91e7032a60f7acf5ec7a4f83ecfe",
+                "code": "HF07",
+                "label": "Медь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF08": {
+                "src": "interior/handles/HR/HF08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "a062be7e5cebcd7cd25bbb1abfffb41a87e59b2a86ee0ca80b2b74758ef62495",
+                "code": "HF08",
+                "label": "Медь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF09": {
+                "src": "interior/handles/HR/HF09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "5458afbb0a92a10cb874e8f235a4830bfb29e3605964903546ef369c53a915d1",
+                "code": "HF09",
+                "label": "Медь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              }
+            },
+            "registration": {
+              "mode": "PROJECTIVE_FRONT_PLANE_TRANSFER",
+              "sourceScene": "SCN-PRODUCT-01",
+              "sourceQuad": [
+                [
+                  147,
+                  332
+                ],
+                [
+                  1343,
+                  375
+                ],
+                [
+                  1343,
+                  833
+                ],
+                [
+                  147,
+                  707
+                ]
+              ],
+              "targetQuad": [
+                [
+                  423,
+                  488
+                ],
+                [
+                  1371,
+                  530
+                ],
+                [
+                  1371,
+                  904
+                ],
+                [
+                  423,
+                  775
+                ]
+              ]
+            }
+          },
+          "HB": {
+            "label": "Парные скобы",
+            "options": {
+              "HF01": {
+                "src": "interior/handles/HB/HF01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "6a089b3d475bd456c24b964a0da376f2068078cdbdcb158f2a13b25db42a2c05",
+                "code": "HF01",
+                "label": "Нержавеющая сталь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF02": {
+                "src": "interior/handles/HB/HF02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "8b9befa8dc5ccb36124c50b4ee44ce730848a5147727ce0f0a0abe344857b9d1",
+                "code": "HF02",
+                "label": "Нержавеющая сталь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF03": {
+                "src": "interior/handles/HB/HF03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fa402bad566ef583228df7b398e157dafed8c17a6aedb568c2c06089bd844c96",
+                "code": "HF03",
+                "label": "Нержавеющая сталь · Cloud",
+                "enabled": false,
+                "disabled": true,
+                "placeholder": true
+              },
+              "HF04": {
+                "src": "interior/handles/HB/HF04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "654f8c8caf3fee12f8b70f7fca491f1567af97b9e2e82c6267db478f389004f0",
+                "code": "HF04",
+                "label": "Латунь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF05": {
+                "src": "interior/handles/HB/HF05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "0220df0cda4f4fc5132170346d54d466a58f7075a4684ab792e4d0c1e3dc6fad",
+                "code": "HF05",
+                "label": "Латунь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF06": {
+                "src": "interior/handles/HB/HF06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "923fc8c12d81ddbaf40bf5003bfc56edae5fed30265c9e25700325294e4986d8",
+                "code": "HF06",
+                "label": "Латунь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF07": {
+                "src": "interior/handles/HB/HF07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "b8562ded6c611132523b52540295eddb77cc5132e282c7f067d72340222c3b2e",
+                "code": "HF07",
+                "label": "Медь · шлифовка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF08": {
+                "src": "interior/handles/HB/HF08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "8da9826915d10e6cd24c86ab4461cd8010e562b7e4a14eddae51844875ac2154",
+                "code": "HF08",
+                "label": "Медь · полировка",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              },
+              "HF09": {
+                "src": "interior/handles/HB/HF09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "66fb96c9b06d6b07f940bb1bae72f47c0225d31cb3a5d9baf5e2f38217d2290d",
+                "code": "HF09",
+                "label": "Медь · патина",
+                "enabled": true,
+                "disabled": false,
+                "placeholder": false
+              }
+            },
+            "registration": {
+              "mode": "PROJECTIVE_FRONT_PLANE_TRANSFER",
+              "sourceScene": "SCN-PRODUCT-01",
+              "sourceQuad": [
+                [
+                  147,
+                  332
+                ],
+                [
+                  1343,
+                  375
+                ],
+                [
+                  1343,
+                  833
+                ],
+                [
+                  147,
+                  707
+                ]
+              ],
+              "targetQuad": [
+                [
+                  423,
+                  488
+                ],
+                [
+                  1371,
+                  530
+                ],
+                [
+                  1371,
+                  904
+                ],
+                [
+                  423,
+                  775
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "groups": {
+    "body": {
+      "B01": {
+        "src": "body/B01.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "222eaa52986e6b0bf35fddf169092484f0390f35b87b7787bc413400e6e3772b",
+        "code": "B01",
+        "label": "Орех натуральный",
+        "enabled": true
+      },
+      "B02": {
+        "src": "body/B02.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "f0f6366332f13269a0f7a0d9ab1dcabdaf88957d5f12178717da3a5ae484f248",
+        "code": "B02",
+        "label": "Дуб натуральный",
+        "enabled": true
+      },
+      "B03": {
+        "src": "body/B03.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "9ad30af24b2422e35a38714ccc98aeb38643ef273f9e59a5878784a44587ef39",
+        "code": "B03",
+        "label": "Эмаль белая",
+        "enabled": true
+      },
+      "B04": {
+        "src": "body/B04.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "dae2c55191e51696a46b98f3be398e414d907ed433e9b2eb0d0580d2d9632245",
+        "code": "B04",
+        "label": "Эмаль оливковая",
+        "enabled": true
+      },
+      "B05": {
+        "src": "body/B05.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "26729646246fa164908fcfd1649c32a56a0a94058b87943b07a558b5b6e9140e",
+        "code": "B05",
+        "label": "Эмаль черная",
+        "enabled": true
+      }
+    },
+    "metal": {
+      "M01": {
+        "src": "metal/M01.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "fee6f5ba8ad5a14575ef10a01b8e8cdd5c951df86b7f66bf699348be4f377def",
+        "code": "M01",
+        "label": "Нержавеющая сталь · шлифовка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M02": {
+        "src": "metal/M02.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "72ee039e7423c0434d45e2cfbe5199d5ecfe8e9b0ef97819d1f3baa838145319",
+        "code": "M02",
+        "label": "Нержавеющая сталь · полировка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M03": {
+        "src": "metal/M03.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "ac2af8288292f9981b9ae7a3fc09c26611ea27a07c97d40ffedf793339547732",
+        "code": "M03",
+        "label": "Нержавеющая сталь · Cloud",
+        "enabled": false,
+        "disabled": true,
+        "placeholder": true
+      },
+      "M04": {
+        "src": "metal/M04.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "3ba6860c76b191ccf01dd8c71b67aea0a70b8c57643f8d86ebb6d4ec0319a443",
+        "code": "M04",
+        "label": "Латунь · шлифовка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M05": {
+        "src": "metal/M05.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "5089432bb10d44a25565757f7f7a368bd81435225753e9c4981fbbd3f1245e75",
+        "code": "M05",
+        "label": "Латунь · полировка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M06": {
+        "src": "metal/M06.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "7041d104ca1698cb14844ee827efec1e355430a5d0d65bb5b49d8cd3643bcbab",
+        "code": "M06",
+        "label": "Латунь · патина",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M07": {
+        "src": "metal/M07.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "cec85b7dc59ef75695b20f67d616472a9596727cb171c3bc865387079247e5fc",
+        "code": "M07",
+        "label": "Медь · шлифовка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M08": {
+        "src": "metal/M08.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "fc27b97aa5fe0ab531fe100d922ef33166ab2db4a2b28317b4f1e956b52a124e",
+        "code": "M08",
+        "label": "Медь · полировка",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      },
+      "M09": {
+        "src": "metal/M09.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "a890e2d44df0a7173f02ded5d1dfdc5385f20f5694d06f50f8e3ffa859c9a6a9",
+        "code": "M09",
+        "label": "Медь · патина",
+        "enabled": true,
+        "disabled": false,
+        "placeholder": false
+      }
+    },
+    "stone": {
+      "S01": {
+        "src": "stone/S01.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "21f74a55595818202d9e2677346a2618e2794658fab4f8586df798766eb22e05",
+        "code": "S01",
+        "label": "Мрамор белый · 20 мм",
+        "enabled": true,
+        "thicknessMm": 20
+      },
+      "S02": {
+        "src": "stone/S02.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "f6b03293aadbaddf2f14930daa6d7b8dc52ef907771ebaf6c95be207efdc5b1a",
+        "code": "S02",
+        "label": "Мрамор черный · 20 мм",
+        "enabled": true,
+        "thicknessMm": 20
+      }
+    },
+    "handles": {
+      "H0": {
+        "label": "Push-to-open / без ручек",
+        "options": {
+          "HF00": {
+            "code": "HF00",
+            "label": "Нет видимой ручки",
+            "src": null,
+            "enabled": true
+          }
+        }
+      },
+      "HR": {
+        "label": "Круглая split-pair",
+        "options": {
+          "HF01": {
+            "src": "handles/HR/HF01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "361de6fd71d4fbfc2da2fa16e4d4b923f121bdde60feaa60b1841cd1a5db13c8",
+            "code": "HF01",
+            "label": "Нержавеющая сталь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF02": {
+            "src": "handles/HR/HF02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "00a1885943f518ceba26116d7b064622d61f523a519310b0337dcefcf42d07ef",
+            "code": "HF02",
+            "label": "Нержавеющая сталь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF03": {
+            "src": "handles/HR/HF03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f3da591e2265ed8524440c9126e98a84c173cdf17c947d12347e7e84207eea67",
+            "code": "HF03",
+            "label": "Нержавеющая сталь · Cloud",
+            "enabled": false,
+            "disabled": true,
+            "placeholder": true
+          },
+          "HF04": {
+            "src": "handles/HR/HF04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1b89b4f637a6f185be14a0c2eb46ed937b81fbf9c81d5df653e00f372efecc11",
+            "code": "HF04",
+            "label": "Латунь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF05": {
+            "src": "handles/HR/HF05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "2373410ffcd878f6eb9d5b2344f2dfffc295ebd5b18ab4082bf228daef6ce9de",
+            "code": "HF05",
+            "label": "Латунь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF06": {
+            "src": "handles/HR/HF06.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c73ba4a147e37c79f5554f33d1e252702c9730eaf09d2d21f09e1268c22eee5e",
+            "code": "HF06",
+            "label": "Латунь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF07": {
+            "src": "handles/HR/HF07.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "26333def69e8e074e8d12133e5c66af09e008bee78f32b8ae23b9b220d689da4",
+            "code": "HF07",
+            "label": "Медь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF08": {
+            "src": "handles/HR/HF08.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c204e3a108ef1a3f155e690fd0ed8b8607ff5763867e40f4505ac749a3954daa",
+            "code": "HF08",
+            "label": "Медь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF09": {
+            "src": "handles/HR/HF09.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ee03904016388fcaa6de9b82e2cd90254ee7f551b64e77bb974deb7b84013ed4",
+            "code": "HF09",
+            "label": "Медь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          }
+        },
+        "extraction": {
+          "source": "01a_sideboard_round_split_handle.png",
+          "roi": {
+            "x0": 620,
+            "y0": 390,
+            "x1": 840,
+            "y1": 660
+          },
+          "threshold": 16,
+          "selectedComponentSizes": [
+            13962
+          ]
+        }
+      },
+      "HB": {
+        "label": "Парные скобы",
+        "options": {
+          "HF01": {
+            "src": "handles/HB/HF01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "23c1e8ed8b5a146851eb298ff05978bedbcb5de08f3ac50439bd52260246d042",
+            "code": "HF01",
+            "label": "Нержавеющая сталь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF02": {
+            "src": "handles/HB/HF02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "da83855f036489bbd1d580ef78f970cb61a9ecc9fe997294e91c0d9df5ba77e5",
+            "code": "HF02",
+            "label": "Нержавеющая сталь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF03": {
+            "src": "handles/HB/HF03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fc5f077692ef761453deef7df55d1c972781a565d4848cb1f336be8fd4128958",
+            "code": "HF03",
+            "label": "Нержавеющая сталь · Cloud",
+            "enabled": false,
+            "disabled": true,
+            "placeholder": true
+          },
+          "HF04": {
+            "src": "handles/HB/HF04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "04ce8e1146bd9beef230df768dde8d2ecdf09846325ff3057ee25e6ae3e702c7",
+            "code": "HF04",
+            "label": "Латунь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF05": {
+            "src": "handles/HB/HF05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "74f3680aeee3a8716759ad3ab85e8e2de0572bf2dc581184d5335662b6a5140f",
+            "code": "HF05",
+            "label": "Латунь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF06": {
+            "src": "handles/HB/HF06.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c944ff8d66d2fdd5f9954b418b1405b626478e29cf4fc927a7d5e74e7dd4ca25",
+            "code": "HF06",
+            "label": "Латунь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF07": {
+            "src": "handles/HB/HF07.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c0c9e8e5cdaf39218b44638e8aea19c1225b01b2823aca58f344b020bb04805a",
+            "code": "HF07",
+            "label": "Медь · шлифовка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF08": {
+            "src": "handles/HB/HF08.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "50f3fecbdbb45521bc19b8d3cce10769c2c3e71b5cdfdf5d02b5a46c91667892",
+            "code": "HF08",
+            "label": "Медь · полировка",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          },
+          "HF09": {
+            "src": "handles/HB/HF09.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c28b841b9d053cbeeb3f76da972e019dbc0cc6dd0919dcdf50eb7da037af371c",
+            "code": "HF09",
+            "label": "Медь · патина",
+            "enabled": true,
+            "disabled": false,
+            "placeholder": false
+          }
+        },
+        "extraction": {
+          "source": "01b_sideboard_bridge_handles.png",
+          "roi": {
+            "x0": 620,
+            "y0": 390,
+            "x1": 840,
+            "y1": 660
+          },
+          "threshold": 16,
+          "selectedComponentSizes": [
+            5942,
+            5215
+          ]
+        }
+      }
+    }
+  },
+  "defaults": {
+    "body": "B01",
+    "metal": "M06",
+    "stone": "S02",
+    "handleGeometry": "HR",
+    "handleFinish": "HF06"
+  },
+  "presets": [
+    {
+      "id": "P01",
+      "name": "Signature Patina",
+      "body": "B01",
+      "metal": "M06",
+      "stone": "S02",
+      "handleGeometry": "HR",
+      "handleFinish": "HF06"
+    },
+    {
+      "id": "P02",
+      "name": "Quiet Walnut",
+      "body": "B01",
+      "metal": "M04",
+      "stone": "S02",
+      "handleGeometry": "H0",
+      "handleFinish": "HF00"
+    },
+    {
+      "id": "P03",
+      "name": "Formal Walnut",
+      "body": "B01",
+      "metal": "M05",
+      "stone": "S01",
+      "handleGeometry": "HB",
+      "handleFinish": "HF05"
+    },
+    {
+      "id": "P04",
+      "name": "Light Oak Steel",
+      "body": "B02",
+      "metal": "M01",
+      "stone": "S01",
+      "handleGeometry": "HB",
+      "handleFinish": "HF01"
+    },
+    {
+      "id": "P05",
+      "name": "Graphic Oak",
+      "body": "B02",
+      "metal": "M02",
+      "stone": "S02",
+      "handleGeometry": "H0",
+      "handleFinish": "HF00"
+    },
+    {
+      "id": "P06",
+      "name": "Aged Copper Oak",
+      "body": "B02",
+      "metal": "M09",
+      "stone": "S02",
+      "handleGeometry": "HR",
+      "handleFinish": "HF09"
+    },
+    {
+      "id": "P07",
+      "name": "White Copper",
+      "body": "B03",
+      "metal": "M08",
+      "stone": "S01",
+      "handleGeometry": "H0",
+      "handleFinish": "HF00"
+    },
+    {
+      "id": "P08",
+      "name": "Monochrome Contrast",
+      "body": "B03",
+      "metal": "M02",
+      "stone": "S02",
+      "handleGeometry": "HB",
+      "handleFinish": "HF02"
+    },
+    {
+      "id": "P09",
+      "name": "Olive Heritage",
+      "body": "B04",
+      "metal": "M06",
+      "stone": "S02",
+      "handleGeometry": "HR",
+      "handleFinish": "HF06"
+    },
+    {
+      "id": "P10",
+      "name": "Olive Copper Line",
+      "body": "B04",
+      "metal": "M07",
+      "stone": "S01",
+      "handleGeometry": "HB",
+      "handleFinish": "HF07"
+    },
+    {
+      "id": "P11",
+      "name": "Black Brass",
+      "body": "B05",
+      "metal": "M05",
+      "stone": "S01",
+      "handleGeometry": "HR",
+      "handleFinish": "HF05"
+    },
+    {
+      "id": "P12",
+      "name": "Black Aged Copper",
+      "body": "B05",
+      "metal": "M09",
+      "stone": "S02",
+      "handleGeometry": "H0",
+      "handleFinish": "HF00"
+    }
+  ],
+  "qa": {
+    "contact_sheet": {
+      "src": "qa/contact_sheet.png",
+      "width": 1536,
+      "height": 768,
+      "sha256": "f1fbe96abe93d700405f0c996aecb850b9387dd8a2f76b137651c772ff8a9ba8"
+    },
+    "masks_overlay": {
+      "src": "qa/masks_overlay.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "65320bb5b30bc0db16eabcba46e343a92bcea08fd2f462f98a371ce528634fae"
+    },
+    "body": {
+      "src": "qa/masks/body.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a1076e636373d77281ea084ff8731f9f07a0ca86f2bb16b39f67c9efbc520e82"
+    },
+    "metal": {
+      "src": "qa/masks/metal.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "acd43f1c6b089fe2ad9a5b30e686646ad0bfd744b5e68460a5bb8578535e988e"
+    },
+    "stone": {
+      "src": "qa/masks/stone.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "48e42d653e11d1c0eaf4cff48035d39a748f67133e6766d7ab741776bb13f9c5"
+    },
+    "handle_HR": {
+      "src": "qa/masks/handle_HR.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "7682fe6db4f4f1e58c184ab918f3e6804db06363d1cbbccf6ab92d9f5bb8bd9d"
+    },
+    "handle_HB": {
+      "src": "qa/masks/handle_HB.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "7498874239f46005091729027ddd4e683de0945e73a87ee8e0701b33856fb852"
+    },
+    "handle_HR_material": {
+      "src": "qa/masks/handle_HR_material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "746bcb65d5379a86fd8f76c04d35e78905b2bd72841dea8f353ec836561829e8"
+    },
+    "handle_HB_material": {
+      "src": "qa/masks/handle_HB_material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2aab43238b9d4e0cd8c657662eb10626586ef80688830293fb3158db8cae7d31"
+    },
+    "handle_HR_shadow": {
+      "src": "qa/masks/handle_HR_shadow.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9a020ab497ae6adaca78b1c3f31eb186cb5969a840f6549f017e228e2a97406a"
+    },
+    "handle_HB_shadow": {
+      "src": "qa/masks/handle_HB_shadow.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "0447d627437b0fb9ad5d70857bee0294d8ec29ade4b2f4a6ce79d4900801683a"
+    },
+    "interior_body": {
+      "src": "qa/masks/interior_body.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "db2f7aede50d6c034484981eda38b435b74ac96ee9b0046761fb90dfc4c0ca53"
+    },
+    "interior_metal": {
+      "src": "qa/masks/interior_metal.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f1a8fb4b54062a04e9cf12216e1e64b63a1342ac7d8b0945acccd327ed46545a"
+    },
+    "interior_stone": {
+      "src": "qa/masks/interior_stone.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c1d4d91a254e9e1dd68b46a23e6c4deebfdfc6aab58c9ff3d28543a2f8eea4ba"
+    },
+    "interior_contact_sheet": {
+      "src": "qa/interior_contact_sheet.png",
+      "width": 1536,
+      "height": 682,
+      "sha256": "5435cc73a035d49d291f018718057888641c62e48048c85ab5743de6340b2668"
+    },
+    "P01_default": {
+      "src": "qa/P01_default.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ac571493ae8a8e761fe1a5ebd37935bef93120631a9b8cf9cb3bdbff154d020d"
+    },
+    "P11_black_brass": {
+      "src": "qa/P11_black_brass.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9e7797d0ddf6d616151620fef84943a1526aaa510a11a40078ba6b9a87e04c91"
+    },
+    "independent_M01_HF06": {
+      "src": "qa/independent_M01_HF06.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "75f4f4d1dcbd81a6468390d092233c40f88daab2b7b8e82397aa86159c075ab9"
+    },
+    "HB_sample": {
+      "src": "qa/HB_sample.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "5826402aa2898535c25edbb9f12af4320926550b409a88475f0f0207acbb08e4"
+    },
+    "H0_sample": {
+      "src": "qa/H0_sample.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "512fdd53de5486a186c7e9ed75a4bd7f4ec2e00e4cfdcb289f716b50880d5dd6"
+    },
+    "interior_HR_sample": {
+      "src": "qa/interior_HR_sample.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "63b98e3772ea98686d57a33b9623320fa59aaddea0ea0b26088e7388c5166a9d"
+    },
+    "interior_HB_sample": {
+      "src": "qa/interior_HB_sample.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "40f35f8023e583ff66d5c9c42ce12840e9965c561f80cddf68ce962d4efeb0ee"
+    },
+    "interior_H0_sample": {
+      "src": "qa/interior_H0_sample.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f540dc1f395b2d7fabe64f01d21db639cddf94c05105ad06f0e994be97ee84ff"
+    }
+  },
+  "deterministicBuild": {
+    "aiGeneratedVariants": false,
+    "randomSeed": null,
+    "note": "All layers are deterministic transforms of pixel-registered canonical renders; product handle geometry comes from localized connected source differences and is registered into the interior by a locked front-plane homography."
+  }
+}

@@ -1,0 +1,1628 @@
+{
+  "schemaVersion": "2.1.0",
+  "assetBase": "../../../",
+  "productId": "AUR-SHL-01",
+  "familyId": "AUR-SHL-01",
+  "name": "Стеллаж AURBRUNE",
+  "category": {
+    "code": "STORAGE/SHELVING",
+    "label": "Стеллаж"
+  },
+  "description": "Асимметричный высокий стеллаж с латунной рамой, ореховыми модулями, тёмными полками и стеклом.",
+  "thumbnail": {
+    "src": "products/AUR-SHL-01/thumbnail.png",
+    "width": 360,
+    "height": 240,
+    "sha256": "1341eb0b331fd55ab86d0c78f5c69f007e659ccdf67919ea59ca2c01afcc0368",
+    "role": "Catalog thumbnail"
+  },
+  "dimensions": {
+    "status": "DRAFT",
+    "display": "1700 × 420 × 2200 мм",
+    "widthMm": 1700,
+    "depthMm": 420,
+    "heightMm": 2200
+  },
+  "status": "LAYER_DEMO_READY",
+  "availability": {
+    "catalog": true,
+    "configurator": {
+      "enabled": true,
+      "mode": "VISUAL_DEMO",
+      "readyGroups": [
+        "BODY",
+        "METAL",
+        "STONE"
+      ],
+      "pendingGroups": []
+    },
+    "order": {
+      "enabled": false,
+      "reason": "NOT_PRODUCTION_APPROVED"
+    },
+    "scenes": {
+      "SCN-PRODUCT-01": {
+        "available": true,
+        "status": "READY",
+        "note": "Предметная visual-demo сцена; не является производственным допуском."
+      },
+      "SCN-INTERIOR-SHL-01": {
+        "available": true,
+        "status": "READY",
+        "note": "Dedicated interior visual-demo: BODY/METAL/STONE переключаются по RGB material-ID; стекло, тёмные полки и декор остаются исходными."
+      },
+      "SCN-INTERIOR-LIVING-01": {
+        "available": true,
+        "status": "READY",
+        "note": "Групповая интерьерная visual-demo сцена: BODY/METAL/STONE синхронно применяются к журнальному, приставному столам и стеллажу."
+      }
+    }
+  },
+  "sourceImages": [
+    {
+      "file": "03_shelving_unit.png",
+      "sha256": "2efcb2596e66160738e7f432cd67d16c678bb51fc68510e2edb3c201572cf121"
+    },
+    {
+      "file": "03_shelving_unit_ID.png",
+      "sha256": "dab0fe3fa44843bb56dc63b8aa3d6b3dfa5dc72e06673bbfcc49b45c2889b0e5",
+      "role": "MATERIAL_ID_RGB"
+    }
+  ],
+  "scenes": {
+    "SCN-PRODUCT-01": {
+      "sceneId": "SCN-PRODUCT-01",
+      "role": "PRODUCT",
+      "status": "READY",
+      "sourceImage": "03_shelving_unit.png",
+      "canvas": {
+        "width": 1024,
+        "height": 1536,
+        "colorSpace": "sRGB",
+        "format": "PNG_RGBA"
+      },
+      "registration": {
+        "mode": "PIXEL_LOCKED",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotationDeg": 0
+      },
+      "assets": {
+        "background": {
+          "src": "products/AUR-SHL-01/SCN-PRODUCT-01/background.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "8a0c743e086f15bd9baa303aa6e10e6269ae904a0c80126abb137b3bf2dbb752",
+          "role": "Opaque canonical photographic backplate"
+        },
+        "base": {
+          "src": "products/AUR-SHL-01/SCN-PRODUCT-01/base.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "a4bd639d3aafe52626d0c20994a243254d3a45a144341dad97ff66ea134fbb1e",
+          "role": "Transparent fixed-overlay slot; seams remain in background"
+        }
+      },
+      "zoneSet": "SCN-PRODUCT-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "STONE"
+      ],
+      "note": "Предметная visual-demo сцена; не является производственным допуском."
+    },
+    "SCN-INTERIOR-SHL-01": {
+      "sceneId": "SCN-INTERIOR-SHL-01",
+      "role": "INTERIOR_SINGLE",
+      "status": "READY",
+      "sourceImage": "07_shelving_interior.png",
+      "products": [
+        "AUR-SHL-01"
+      ],
+      "canvas": {
+        "width": 1024,
+        "height": 1536,
+        "colorSpace": "sRGB",
+        "format": "PNG_RGBA"
+      },
+      "registration": {
+        "mode": "PIXEL_LOCKED",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotationDeg": 0
+      },
+      "assets": {
+        "background": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/background.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "d0db979978da633cd0cef90b927e3e2610e9757431e7945d03d3ac939e8079dc",
+          "role": "Registered layered interior backplate"
+        },
+        "base": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/base.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "a4bd639d3aafe52626d0c20994a243254d3a45a144341dad97ff66ea134fbb1e",
+          "role": "Transparent fixed-overlay slot"
+        }
+      },
+      "zoneSet": "SCN-INTERIOR-SHL-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "STONE",
+        "METAL"
+      ],
+      "note": "Dedicated interior visual-demo: BODY/METAL/STONE переключаются по RGB material-ID; стекло, тёмные полки и декор остаются исходными.",
+      "materialIdSource": {
+        "file": "07_shelving_interior_ID.png",
+        "sha256": "02d2d3fa43495bc487707e2d3af107acb586703bad11273a5102a893b33265ad",
+        "role": "MATERIAL_ID_RGB"
+      },
+      "optionGroups": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/BODY.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "9ba71becf5d667f90cff3873c4f45893085948a01cb8e1e488a04087ef360206",
+            "coveragePixels": 140659
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "30b2c07c8fa74531e6a8da02dc503d8c2dd9c37619060c379d60f51cd10b4c40"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "c40b1d57225dcd01bc145ceea287b5e02467e4e7befad24c117523c564361b30"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B03.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "84c216e695664cb354edc73f68ceeed338bd6bb1a64edf6edf67dca142d31e24"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B04.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "af233d242c1a81f52f71e0ca2a559474d9e2f2ccd35023f1e48b79a232eab86a"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B05.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "dd927aa40ffe3d4fbb4064d06de97aeb329a968567dd8eb3b0dfea17804359af"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/STONE.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "17776fa7bd2c211a17e880aad0a50f71c62765398d240d25ef22d1fe1d9c87c0",
+            "coveragePixels": 22565
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/STONE/S01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "c54af8b689a647857a2bd15d6e5b938d94419c7a666759556779bdedcaab4584"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/STONE/S02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "1541912c075a73a1425d16803421f34d6eb73a266a9f7a3fd233c23f86fc8ef9"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/METAL.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "a8b74341f669574771e7655176a9bca063573de6353ab3f00d2acde5547797ed",
+            "coveragePixels": 126034
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "173eed00cd87f4978f5ee3a94a3e68af9c04c8bb0cf048651f484966226e1995"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "ed7560531fd81d52df0626dcedf40a3900eb7345df2d6e1ddcf2df66faace352"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M03.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "29dffe895e81bedaa3fd54d405f8ca89182146a2eb94088118b9d639dfaf4040"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M04.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "4df680f5acb83bb2934e69650e0a5be5e9e13c5495b2102a23824850f81cb78b"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M05.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "2b2ac760a58f8e56d65883851c2047af62f5fc41f8acfe276a33b591a5d09adc"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M06.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "5ca7b5deeaaeca9f09d237bb1bd12ea0a728e259d4fd29b7bad914a2e87849a8"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M07.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "0c3f19475423606eea1419b2f979130125613bea4d3cd135ac52194690ea40e5"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M08.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "8af71e8b69cc37c355f8125d86213511dc8e9f6a27e85ef5cfac01194975dd98"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M09.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "f7b7068fed03df56495688f70a6c876f847442224c8ad41af7655ea1021be7e3"
+              }
+            }
+          }
+        }
+      },
+      "zones": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/BODY.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "9ba71becf5d667f90cff3873c4f45893085948a01cb8e1e488a04087ef360206",
+            "coveragePixels": 140659
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "30b2c07c8fa74531e6a8da02dc503d8c2dd9c37619060c379d60f51cd10b4c40"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "c40b1d57225dcd01bc145ceea287b5e02467e4e7befad24c117523c564361b30"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B03.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "84c216e695664cb354edc73f68ceeed338bd6bb1a64edf6edf67dca142d31e24"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B04.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "af233d242c1a81f52f71e0ca2a559474d9e2f2ccd35023f1e48b79a232eab86a"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/BODY/B05.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "dd927aa40ffe3d4fbb4064d06de97aeb329a968567dd8eb3b0dfea17804359af"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/STONE.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "17776fa7bd2c211a17e880aad0a50f71c62765398d240d25ef22d1fe1d9c87c0",
+            "coveragePixels": 22565
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/STONE/S01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "c54af8b689a647857a2bd15d6e5b938d94419c7a666759556779bdedcaab4584"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/STONE/S02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "1541912c075a73a1425d16803421f34d6eb73a266a9f7a3fd233c23f86fc8ef9"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-SHL-01/masks/METAL.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "a8b74341f669574771e7655176a9bca063573de6353ab3f00d2acde5547797ed",
+            "coveragePixels": 126034
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M01.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "173eed00cd87f4978f5ee3a94a3e68af9c04c8bb0cf048651f484966226e1995"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M02.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "ed7560531fd81d52df0626dcedf40a3900eb7345df2d6e1ddcf2df66faace352"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M03.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "29dffe895e81bedaa3fd54d405f8ca89182146a2eb94088118b9d639dfaf4040"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M04.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "4df680f5acb83bb2934e69650e0a5be5e9e13c5495b2102a23824850f81cb78b"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M05.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "2b2ac760a58f8e56d65883851c2047af62f5fc41f8acfe276a33b591a5d09adc"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M06.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "5ca7b5deeaaeca9f09d237bb1bd12ea0a728e259d4fd29b7bad914a2e87849a8"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M07.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "0c3f19475423606eea1419b2f979130125613bea4d3cd135ac52194690ea40e5"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M08.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "8af71e8b69cc37c355f8125d86213511dc8e9f6a27e85ef5cfac01194975dd98"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-SHL-01/zones/METAL/M09.png",
+                "width": 1024,
+                "height": 1536,
+                "sha256": "f7b7068fed03df56495688f70a6c876f847442224c8ad41af7655ea1021be7e3"
+              }
+            }
+          }
+        }
+      },
+      "defaults": {
+        "body": "B01",
+        "metal": "M06",
+        "stone": "S02"
+      },
+      "presets": [
+        {
+          "id": "P01",
+          "name": "Signature Patina",
+          "body": "B01",
+          "metal": "M06",
+          "stone": "S02"
+        },
+        {
+          "id": "P04",
+          "name": "Light Oak Steel",
+          "body": "B02",
+          "metal": "M01",
+          "stone": "S01"
+        },
+        {
+          "id": "P11",
+          "name": "Black Brass",
+          "body": "B05",
+          "metal": "M05",
+          "stone": "S01"
+        }
+      ],
+      "qa": {
+        "masksOverlay": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/qa/masks_overlay.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "52dab96019952a19f91fc68aaa96e4b3aff525e01af1b80fa1ca9e10e8f45c76"
+        },
+        "P01": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/qa/P01.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "d0db979978da633cd0cef90b927e3e2610e9757431e7945d03d3ac939e8079dc"
+        },
+        "P04": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/qa/P04.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "e6fb475edb64cb1c94957d9e2be5a93e9dabb21a73aaa8c259041bd32cfe6e74"
+        },
+        "P11": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/qa/P11.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "eb02e7b85b270d2c3d5ba948b75a68e0bb82c6d920a1740956bf934ee9d45d8c"
+        },
+        "QA_CONTRAST": {
+          "src": "scenes/SCN-INTERIOR-SHL-01/qa/QA_CONTRAST.png",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "95ddabc5add2dd234aff2f7d45adf8a966fce80a99501e536845381fa8effa56"
+        }
+      }
+    },
+    "SCN-INTERIOR-LIVING-01": {
+      "sceneId": "SCN-INTERIOR-LIVING-01",
+      "role": "INTERIOR_GROUP",
+      "status": "READY",
+      "sourceImage": "15_living_room_collection_interior.png",
+      "products": [
+        "AUR-COF-01",
+        "AUR-SHL-01",
+        "AUR-SDT-01-RF"
+      ],
+      "canvas": {
+        "width": 1536,
+        "height": 1024,
+        "colorSpace": "sRGB",
+        "format": "PNG_RGBA"
+      },
+      "registration": {
+        "mode": "PIXEL_LOCKED",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotationDeg": 0
+      },
+      "assets": {
+        "background": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/background.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "a705f1ecd4a5cbbe9bfa63f0dcd4196823adf65530fd0afd536078e34a321326",
+          "role": "Registered layered interior backplate"
+        },
+        "base": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/base.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "bc37e0f286acfa0b58c97648741a93a612aec8a3b87eff9cd531db27de227c34",
+          "role": "Transparent fixed-overlay slot"
+        }
+      },
+      "zoneSet": "SCN-INTERIOR-LIVING-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "STONE"
+      ],
+      "note": "Групповая интерьерная visual-demo сцена: BODY/METAL/STONE синхронно применяются к журнальному, приставному столам и стеллажу.",
+      "materialIdSource": {
+        "file": "15_living_room_collection_interior_ID.png",
+        "sha256": "ac3c3e01d1fa7f2054c21ede826fcefbf10cf5cdd27aa985057c4830a2680a64",
+        "role": "MATERIAL_ID_RGB"
+      },
+      "optionGroups": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/BODY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1eb10c552a5d720c61efb85f6a21c7b779a38911a977c13ba99b3692d98f97af",
+            "coveragePixels": 89774
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "f88647a067807907ad341ec4ea8b78d033ff2f6971a0a572d12f74dfb36cea11"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "89a2234b9be9f09c57929a4ee25aa6e899567e5d2db0722c4d7ca844f6eb9b09"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "440e307a601b0c3442727a7ceccb10731835063276e3203449fdcaa8f291ee33"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "ed55034ca50ba41d5222f317af7e4f69731e187706b39c0c65e9c1da4d4848bc"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "744383a3fbdaa7c6c533a5e5c9416c47d00b48f0924e976e5589914ef90751e8"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/METAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d3c911b47906512e74c9f7c7d3121cce9567527b9d5668550c56a150ad4c0207",
+            "coveragePixels": 202163
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "6b3795079762f515349135021bca9cb2355d014091f25667d5f6bc4746db01c2"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "029533a818c4c731ec27d776a13c2088b02b5c5da4dd1f3e42fbd7e0f1429081"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "dc3e4b1aebe0ab8043fd0d76d0e83e46a142b396f999ae645cc0dc7342d9cc21"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c54668c9f0cd94df4dd4255c9a9ffbbdc059350263a7521f9f588142446b0699"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "4c9dd14a011786068aba3dec531c6c34e48e8caad055f208522775ca839c36c1"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "2d19565cb3cda75f85a466e8b850bac98d0b930db5ae244ae03f19c92b8f11dd"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9c3bf6f57e6115679dfc7840009849b2bf51d48ae7ef439b455b0232f2e76649"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "a2340c6f8e424fedaca20f31469a1a23986c529cd18eed2283b298ef2d2cada9"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9b50db48b8b47097194b3245a1ad5f092b89a080ff989fa5cd08bc79ee79125d"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/STONE.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f1fe95ec495498e32d96424b85f7469be92034eb16f1fd8764cfb24253e2d6a1",
+            "coveragePixels": 74344
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/STONE/S01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "756d1950580e5a7bbca8706efa78e209f16c215206b7a117b739c1de707d9547"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/STONE/S02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "57cc6e97d3906c1ac30248c6f44d2b3311727279469cf1f08ad1873d7fdfe68f"
+              }
+            }
+          }
+        }
+      },
+      "zones": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/BODY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1eb10c552a5d720c61efb85f6a21c7b779a38911a977c13ba99b3692d98f97af",
+            "coveragePixels": 89774
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "f88647a067807907ad341ec4ea8b78d033ff2f6971a0a572d12f74dfb36cea11"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "89a2234b9be9f09c57929a4ee25aa6e899567e5d2db0722c4d7ca844f6eb9b09"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "440e307a601b0c3442727a7ceccb10731835063276e3203449fdcaa8f291ee33"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "ed55034ca50ba41d5222f317af7e4f69731e187706b39c0c65e9c1da4d4848bc"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/BODY/B05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "744383a3fbdaa7c6c533a5e5c9416c47d00b48f0924e976e5589914ef90751e8"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/METAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d3c911b47906512e74c9f7c7d3121cce9567527b9d5668550c56a150ad4c0207",
+            "coveragePixels": 202163
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "6b3795079762f515349135021bca9cb2355d014091f25667d5f6bc4746db01c2"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "029533a818c4c731ec27d776a13c2088b02b5c5da4dd1f3e42fbd7e0f1429081"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "dc3e4b1aebe0ab8043fd0d76d0e83e46a142b396f999ae645cc0dc7342d9cc21"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "c54668c9f0cd94df4dd4255c9a9ffbbdc059350263a7521f9f588142446b0699"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "4c9dd14a011786068aba3dec531c6c34e48e8caad055f208522775ca839c36c1"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "2d19565cb3cda75f85a466e8b850bac98d0b930db5ae244ae03f19c92b8f11dd"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9c3bf6f57e6115679dfc7840009849b2bf51d48ae7ef439b455b0232f2e76649"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "a2340c6f8e424fedaca20f31469a1a23986c529cd18eed2283b298ef2d2cada9"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/METAL/M09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9b50db48b8b47097194b3245a1ad5f092b89a080ff989fa5cd08bc79ee79125d"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-LIVING-01/masks/STONE.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f1fe95ec495498e32d96424b85f7469be92034eb16f1fd8764cfb24253e2d6a1",
+            "coveragePixels": 74344
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/STONE/S01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "756d1950580e5a7bbca8706efa78e209f16c215206b7a117b739c1de707d9547"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-LIVING-01/zones/STONE/S02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "57cc6e97d3906c1ac30248c6f44d2b3311727279469cf1f08ad1873d7fdfe68f"
+              }
+            }
+          }
+        }
+      },
+      "defaults": {
+        "body": "B01",
+        "metal": "M06",
+        "stone": "S02"
+      },
+      "presets": [
+        {
+          "id": "P01",
+          "name": "Signature Patina",
+          "body": "B01",
+          "metal": "M06",
+          "stone": "S02"
+        },
+        {
+          "id": "P04",
+          "name": "Light Oak Steel",
+          "body": "B02",
+          "metal": "M01",
+          "stone": "S01"
+        },
+        {
+          "id": "P11",
+          "name": "Black Brass",
+          "body": "B05",
+          "metal": "M05",
+          "stone": "S01"
+        }
+      ],
+      "qa": {
+        "masksOverlay": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/qa/masks_overlay.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "796bd652b0c6214430372a4f3fa7fd19a1129ba6b556ea48ecfba80ed7d2628f"
+        },
+        "P01": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/qa/P01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "7361f0ced0022f8b8965c71889bbf6905e80ca693d3db87441e11ab0e09673c6"
+        },
+        "P04": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/qa/P04.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "5cf4c622c3287a6605ab5d3f6aff659fd2fa13d5dfb362f05fb2ddbce9fb6b3c"
+        },
+        "P11": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/qa/P11.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "e78a9c5ebfba82abb9da10b0ce55bb66266501e09c5655b925f5365236f2befd"
+        },
+        "QA_CONTRAST": {
+          "src": "scenes/SCN-INTERIOR-LIVING-01/qa/QA_CONTRAST.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "c3bb8033673c684136ec473a8859394e54fd77ea91d4821a4e7eae47557b79d6"
+        }
+      }
+    }
+  },
+  "optionGroups": {
+    "BODY": {
+      "id": "BODY",
+      "status": "READY",
+      "note": "Детерминированная визуальная замена отделки по зарегистрированной image-space mask.",
+      "library": "BODY",
+      "mask": {
+        "src": "products/AUR-SHL-01/SCN-PRODUCT-01/masks/BODY.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f3bb6b88d88cd9f3ee123a3edd7bfde0ff596c5732c27f0a5b774ee1c931559b",
+        "coveragePixels": 180543
+      },
+      "options": {
+        "B01": {
+          "code": "B01",
+          "label": "Орех натуральный",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/BODY/B01.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "3ff7e0e4bdc7a6a492a399b20f046e38e794739aa9210069fe2a005eb40b95a3"
+          }
+        },
+        "B02": {
+          "code": "B02",
+          "label": "Дуб натуральный",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/BODY/B02.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "38aa50391fc4ef370f1fed5c16bf7697f5dfa2d09cd4dc2db69517062748c598"
+          }
+        },
+        "B03": {
+          "code": "B03",
+          "label": "Эмаль белая",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/BODY/B03.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "0314ec29d504c9a6be8dc353af24cd1e89cc78351ed0eb8b3c599dc2e5a0ef5f"
+          }
+        },
+        "B04": {
+          "code": "B04",
+          "label": "Эмаль оливковая",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/BODY/B04.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "d9e30b97f15ce5c44971a0562d0c1126968aac309993097b7d3a9aefcfefcfd9"
+          }
+        },
+        "B05": {
+          "code": "B05",
+          "label": "Эмаль чёрная",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/BODY/B05.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "585363a334eca4307ffb5f100a279fe8590c018852b237a23374eb25a72eadac"
+          }
+        }
+      }
+    },
+    "METAL": {
+      "id": "METAL",
+      "status": "READY",
+      "note": "Детерминированная визуальная замена отделки по зарегистрированной image-space mask.",
+      "library": "METAL",
+      "mask": {
+        "src": "products/AUR-SHL-01/SCN-PRODUCT-01/masks/METAL.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "ef09d7c56e81b52d33677aace41d56c884d631ea272319f4efbdcd5953264dfe",
+        "coveragePixels": 117876
+      },
+      "options": {
+        "M01": {
+          "code": "M01",
+          "label": "Нержавеющая сталь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M01.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "993a59ed55a61288dceecaf09af667d636ed690456a749760fa2623414a83e28"
+          }
+        },
+        "M02": {
+          "code": "M02",
+          "label": "Нержавеющая сталь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M02.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "f673a24e52be8673d541ae5011a7505a09c80b34333e6c97f31cc25c624b3671"
+          }
+        },
+        "M03": {
+          "code": "M03",
+          "label": "Нержавеющая сталь · Cloud",
+          "enabled": false,
+          "disabled": true,
+          "note": "Нужен утверждённый физический образец Cloud.",
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M03.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "8661028782667930f76161879d73f99d3ae4eeea2a89268941483640612ce80c"
+          }
+        },
+        "M04": {
+          "code": "M04",
+          "label": "Латунь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M04.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "e69edec5e2b1c43132c46c7905fefd01ff6289087d3561bfb95acf943e646833"
+          }
+        },
+        "M05": {
+          "code": "M05",
+          "label": "Латунь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M05.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "2a2f7ee3efe8a4bda3b0a25f99b1fe6cbc7b40887e732f01f1fe8732e2ea76ea"
+          }
+        },
+        "M06": {
+          "code": "M06",
+          "label": "Латунь · патина",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M06.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "905b240e5b636174339f7b2c1948d6e21ca90dcf2b5f797bfc286fbd944fd072"
+          }
+        },
+        "M07": {
+          "code": "M07",
+          "label": "Медь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M07.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "844548b0df41c847b922c0a048413ecda75dcfe49746712b56a554ddc08cd5b4"
+          }
+        },
+        "M08": {
+          "code": "M08",
+          "label": "Медь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M08.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "103bf623a78c1f8940244a823747547fdc9bb87ee4ce3feede73969f8b91201c"
+          }
+        },
+        "M09": {
+          "code": "M09",
+          "label": "Медь · патина",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/METAL/M09.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "807b2ffe290cfe8a2b514a7a37ae90e1ea42f94f523d6b873e98dfa85c93cc7e"
+          }
+        }
+      }
+    },
+    "STONE": {
+      "id": "STONE",
+      "status": "READY",
+      "note": "Детерминированная визуальная замена отделки по зарегистрированной image-space mask.",
+      "library": "STONE",
+      "mask": {
+        "src": "products/AUR-SHL-01/SCN-PRODUCT-01/masks/STONE.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "fddddaaf1bfcf40b8eea2de8109b499457237ff5aa993554e76848a3cb5cdb1c",
+        "coveragePixels": 27881
+      },
+      "options": {
+        "S01": {
+          "code": "S01",
+          "label": "Мрамор белый · 20 мм",
+          "enabled": true,
+          "disabled": false,
+          "thicknessMm": 20,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/STONE/S01.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "dbe72137f720d04ef846c7bd00e196c684c00e14e73172f4b27d5632f879a204"
+          }
+        },
+        "S02": {
+          "code": "S02",
+          "label": "Мрамор чёрный · 20 мм",
+          "enabled": true,
+          "disabled": false,
+          "thicknessMm": 20,
+          "asset": {
+            "src": "products/AUR-SHL-01/SCN-PRODUCT-01/zones/STONE/S02.png",
+            "width": 1024,
+            "height": 1536,
+            "sha256": "9bac8962a4e56a34f695f89cfcdc13303fac367f980c1a3cd9da4d64efc677ac"
+          }
+        }
+      }
+    },
+    "GLASS": {
+      "id": "GLASS",
+      "status": "FIXED",
+      "note": "Стекло G01, отражения и прозрачность остаются исходными."
+    },
+    "HANDLE": {
+      "id": "HANDLE",
+      "status": "N_A",
+      "note": "Накладные ручки отсутствуют."
+    }
+  },
+  "defaults": {
+    "body": "B01",
+    "metal": "M06",
+    "stone": "S02"
+  },
+  "presets": [
+    {
+      "id": "P01",
+      "name": "Signature Patina",
+      "body": "B01",
+      "metal": "M06",
+      "stone": "S02"
+    },
+    {
+      "id": "P04",
+      "name": "Light Oak Steel",
+      "body": "B02",
+      "metal": "M01",
+      "stone": "S01"
+    },
+    {
+      "id": "P11",
+      "name": "Black Brass",
+      "body": "B05",
+      "metal": "M05",
+      "stone": "S01"
+    }
+  ],
+  "blockers": [
+    "Стекло G01 остаётся фиксированным до отдельного reflection/refraction pass.",
+    "Конфликт размеров со старым brief."
+  ],
+  "qa": {
+    "masksOverlay": {
+      "src": "products/AUR-SHL-01/SCN-PRODUCT-01/qa/masks_overlay.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "064cdf3ed3eb645ea63ddee61a701b65f6e4144525e48a062578ab0be389922a"
+    },
+    "P01": {
+      "src": "products/AUR-SHL-01/SCN-PRODUCT-01/qa/P01.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "8a0c743e086f15bd9baa303aa6e10e6269ae904a0c80126abb137b3bf2dbb752"
+    },
+    "P04": {
+      "src": "products/AUR-SHL-01/SCN-PRODUCT-01/qa/P04.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "2c3ef782b2f11ab562b7ea647ef55d6b431628fff0ba191c15c7342a7ed085a5"
+    },
+    "P11": {
+      "src": "products/AUR-SHL-01/SCN-PRODUCT-01/qa/P11.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "932394795985937f3e35cd0806f580f4a3d359bf98fc7ee3b358cd1f2e797622"
+    },
+    "QA_CONTRAST": {
+      "src": "products/AUR-SHL-01/SCN-PRODUCT-01/qa/QA_CONTRAST.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "c9ebeef9fa52c5a6479e9a7e9461d07b3fc73f930eda67c0a8ba8ddc5fd45b90"
+    }
+  }
+}

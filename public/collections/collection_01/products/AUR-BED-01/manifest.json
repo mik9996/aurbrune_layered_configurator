@@ -1,0 +1,2149 @@
+{
+  "schemaVersion": "2.1.0",
+  "assetBase": "../../../",
+  "productId": "AUR-BED-01",
+  "familyId": "AUR-BED-01",
+  "name": "Кровать AURBRUNE",
+  "category": {
+    "code": "BEDROOM/BED",
+    "label": "Кровать"
+  },
+  "description": "Кровать с ореховым корпусом, патинированными металлическими крыльями и мягким двухпанельным изголовьем.",
+  "thumbnail": {
+    "src": "products/AUR-BED-01/thumbnail.png",
+    "width": 360,
+    "height": 240,
+    "sha256": "0daab86b8e2cd9c8adbe56d733345ebd00a6b73e3c9ca9796e02fe67cca0cdbc",
+    "role": "Catalog thumbnail"
+  },
+  "dimensions": {
+    "status": "DRAFT",
+    "display": "2380 × 2200 × 1260 мм",
+    "widthMm": 2380,
+    "depthMm": 2200,
+    "heightMm": 1260
+  },
+  "status": "LAYER_DEMO_READY",
+  "availability": {
+    "catalog": true,
+    "configurator": {
+      "enabled": true,
+      "mode": "VISUAL_DEMO",
+      "readyGroups": [
+        "BODY",
+        "METAL",
+        "UPHOLSTERY"
+      ],
+      "pendingGroups": []
+    },
+    "order": {
+      "enabled": false,
+      "reason": "NOT_PRODUCTION_APPROVED"
+    },
+    "scenes": {
+      "SCN-PRODUCT-01": {
+        "available": true,
+        "status": "READY",
+        "note": "Предметная visual-demo сцена; не является производственным допуском."
+      },
+      "SCN-INTERIOR-BEDROOM-01": {
+        "available": true,
+        "status": "READY",
+        "note": "Групповая интерьерная visual-demo сцена: отделка синхронно применяется к кровати и тумбам; ручки H0/HR/HB переключаются локальными зарегистрированными слоями."
+      }
+    }
+  },
+  "sourceImages": [
+    {
+      "file": "09_bed.png",
+      "sha256": "a98339449e6f780e460dce97c5a365acc8f770881782bf8ecc0363b8e30a8bce"
+    },
+    {
+      "file": "09_bed_ID.png",
+      "sha256": "0b6d867580507dc5c19c6b12e3fdd77aa4c125858e46feaaf9a0dd8ac299bd54",
+      "role": "MATERIAL_ID_RGB"
+    }
+  ],
+  "scenes": {
+    "SCN-PRODUCT-01": {
+      "sceneId": "SCN-PRODUCT-01",
+      "role": "PRODUCT",
+      "status": "READY",
+      "sourceImage": "09_bed.png",
+      "canvas": {
+        "width": 1536,
+        "height": 1024,
+        "colorSpace": "sRGB",
+        "format": "PNG_RGBA"
+      },
+      "registration": {
+        "mode": "PIXEL_LOCKED",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotationDeg": 0
+      },
+      "assets": {
+        "background": {
+          "src": "products/AUR-BED-01/SCN-PRODUCT-01/background.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "fcd468185980ec19a1e9c69ea5a28b3955314b8c1599fdc9fe24ca05647b6a12",
+          "role": "Opaque canonical photographic backplate"
+        },
+        "base": {
+          "src": "products/AUR-BED-01/SCN-PRODUCT-01/base.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "bc37e0f286acfa0b58c97648741a93a612aec8a3b87eff9cd531db27de227c34",
+          "role": "Transparent fixed-overlay slot; seams remain in background"
+        }
+      },
+      "zoneSet": "SCN-PRODUCT-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "UPHOLSTERY"
+      ],
+      "note": "Предметная visual-demo сцена; не является производственным допуском."
+    },
+    "SCN-INTERIOR-BEDROOM-01": {
+      "sceneId": "SCN-INTERIOR-BEDROOM-01",
+      "role": "INTERIOR_GROUP",
+      "status": "READY",
+      "sourceImage": "14_bedroom_interior.png",
+      "products": [
+        "AUR-BED-01",
+        "AUR-BST-01"
+      ],
+      "canvas": {
+        "width": 1536,
+        "height": 1024,
+        "colorSpace": "sRGB",
+        "format": "PNG_RGBA"
+      },
+      "registration": {
+        "mode": "PIXEL_LOCKED",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotationDeg": 0
+      },
+      "assets": {
+        "background": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/background.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "151e2b38d650be4f916924d6020e2befbcab126a984b67e196c1c162ee80f18a",
+          "role": "Registered layered interior backplate"
+        },
+        "base": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/base.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "bc37e0f286acfa0b58c97648741a93a612aec8a3b87eff9cd531db27de227c34",
+          "role": "Transparent fixed-overlay slot"
+        }
+      },
+      "zoneSet": "SCN-INTERIOR-BEDROOM-01",
+      "compositingOrder": [
+        "background",
+        "base",
+        "BODY",
+        "METAL",
+        "STONE",
+        "UPHOLSTERY",
+        "HANDLE"
+      ],
+      "supportedHandleGeometry": [
+        "H0",
+        "HR",
+        "HB"
+      ],
+      "note": "Групповая интерьерная visual-demo сцена: отделка синхронно применяется к кровати и тумбам; ручки H0/HR/HB переключаются локальными зарегистрированными слоями.",
+      "materialIdSource": {
+        "file": "14_bedroom_interior_ID.png",
+        "sha256": "c31ac4c71b46b00ff03f6e781dc995054fd7f385870b500079b3a8e32d6a16c5",
+        "role": "MATERIAL_ID_RGB"
+      },
+      "handleExtraction": {
+        "H0": {
+          "mode": "REGISTERED_APPROVED_FEATHERED_SHAPES",
+          "threshold": 12,
+          "rois": [
+            {
+              "x0": 260,
+              "y0": 530,
+              "x1": 350,
+              "y1": 600
+            },
+            {
+              "x0": 1295,
+              "y0": 585,
+              "x1": 1410,
+              "y1": 660
+            }
+          ],
+          "shapes": [
+            {
+              "type": "ellipse",
+              "cx": 307,
+              "cy": 566,
+              "rx": 25,
+              "ry": 27
+            },
+            {
+              "type": "ellipse",
+              "cx": 1352,
+              "cy": 622,
+              "rx": 29,
+              "ry": 28
+            }
+          ],
+          "feather": 2.1,
+          "componentSizes": [
+            [
+              1325,
+              65,
+              49,
+              49,
+              47
+            ],
+            [
+              1310
+            ]
+          ],
+          "outsideRoisChangedPixels": 0,
+          "cleanupMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_H0_CLEANUP.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f6e9d0ff7b6532e9816a18904c3917a08f3463fe74dd5178de85e3fe69def2fe",
+            "coveragePixels": 5953
+          },
+          "cleanupLayer": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/H0_cleanup_layer.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "0f50c0530fa289aa2ee5f4ebce5ceedf691bdef8613a67ca091f85b33595c5da"
+          }
+        },
+        "HR": {
+          "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+          "threshold": 12,
+          "rois": [
+            {
+              "x0": 280,
+              "y0": 540,
+              "x1": 336,
+              "y1": 594
+            },
+            {
+              "x0": 1322,
+              "y0": 596,
+              "x1": 1381,
+              "y1": 649
+            }
+          ],
+          "componentSizes": [
+            [
+              1231,
+              47
+            ],
+            [
+              1310
+            ]
+          ],
+          "outsideRoisChangedPixels": 0,
+          "fullMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fecb21b008257f0ab74d089e2cf60b80935e4541dfbafcecf916f5e200504f2d"
+          },
+          "materialMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_MATERIAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3deba466d4d378dcd23b1173ccdbc8fd8ced13913a77a244a3f57a11d6e6c8b1",
+            "coveragePixels": 2326
+          },
+          "shadowMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_SHADOW.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "62dd53f117613fd2f5453f0cf08d46bb710d50417e74ddbc9ca9002164634f06"
+          }
+        },
+        "HB": {
+          "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+          "threshold": 12,
+          "rois": [
+            {
+              "x0": 270,
+              "y0": 546,
+              "x1": 351,
+              "y1": 591
+            },
+            {
+              "x0": 1306,
+              "y0": 601,
+              "x1": 1409,
+              "y1": 646
+            }
+          ],
+          "componentSizes": [
+            [
+              1082,
+              198,
+              126,
+              60
+            ],
+            [
+              1018
+            ]
+          ],
+          "outsideRoisChangedPixels": 0,
+          "fullMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "2ad15a8f9dd20a7b9020c51f297debc11350ef128751cdee8f2468e94fb2edfd"
+          },
+          "materialMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_MATERIAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "cbdb6153f01b1fac30685b104cdfd02cf438f943aa3407dcb8654ed5182cdb47",
+            "coveragePixels": 1410
+          },
+          "shadowMask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_SHADOW.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f5464e853f7a15d81900b3650d1cb2b03eb3855bd36d5d401976eb41cdeb6bc5"
+          }
+        }
+      },
+      "handleSourceImages": [
+        {
+          "reference": "work/imagegen/bedroom_interior_handles/14_bedroom_interior_H0_generated.png",
+          "file": "14_bedroom_interior_H0_generated.png",
+          "sha256": "367143b6a544570d74b92d63a57b1f59da80a5c278120f1963010ca777038fb2",
+          "role": "REGISTERED_HANDLE_CLEANUP_H0"
+        },
+        {
+          "reference": "work/imagegen/bedroom_interior_handles/14_bedroom_interior_HB_generated.png",
+          "file": "14_bedroom_interior_HB_generated.png",
+          "sha256": "6804e2ec3b52924f787991f7175f20ef649616ca80a5a2278b076abd8960caf3",
+          "role": "REGISTERED_HANDLE_GEOMETRY_HB"
+        }
+      ],
+      "optionGroups": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/BODY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "324bc00b6e28e65b8c84fd6a4452a29d32d75c9fe83cac9748fa9de66e569bb4",
+            "coveragePixels": 151253
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "641f9e8f09f68a01267034c4709157fc76da64bb40c429d126c9eaefb348e29d"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "3fc568133de1446d7da7e1ff486e5b4ece60b6e101f81679e47032f01cea665a"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fe43d84edccb7c27ee72deeb6aa27ae9a5bcec458b1b956c9cb9794220d595bc"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "3f214c915146a8e5a4075abe31bdd7d40d075c6f272d7779aab8f28ef52a7cdf"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "08c87755c8a48dcdbea0766604d57dc5b556ce9c879b3ff0fbc2577d94ac6d1f"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/METAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ed78658ba3cc0acab4c449c62c79c24f930ff64b1ecb57fcdd645e1c810c2f31",
+            "coveragePixels": 79502
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "35613832a985749349a46db20d90673c04976a4d7cd4db7acf3e4e4d47d15787"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "7bb122c211c4177ae484458ea1cdf534ecb28919c9c506004aefa83bc33b6e84"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "a6badfb05780bee89d90048087407f453f8f74b8618fa10aed3f447763115358"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "047503e85b992dfa5c0d56babc7b5f59093c75216b48a9e3916ebd281f86e797"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "f7bb724eb22ee6eab09000650a9d20a0b4b5e6cf2cbac0909d755e596c5862da"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "64ef7798a755bae144ba50303ff1c1f66d137e20f89fcec885c9429c3c1dfe82"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9d37fe30bde9b1f21bb670b40ed57dec5a00678261b17a4b36302a47a3775aaa"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "5011f35a29daa44abc65b3a1b1dff954eeae312d993f70f3633ddeddd99eac7c"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "59fd6a40c7456555224dee8aa2218b22c397caa17cd005527fba681f2742bbb7"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/STONE.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "8f8ffee756283c275103af991dadf208ead5a33e63945915f45375756f554f15",
+            "coveragePixels": 11347
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/STONE/S01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "4c55a84f5581550837cecd0d4cf7dfb2c81bf62e2fe2c700783ff55a2dd69e93"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/STONE/S02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "30078745d9e6db8d2e752896aaa205fa6f1c7f394f647577cd725450ff813969"
+              }
+            }
+          }
+        },
+        "UPHOLSTERY": {
+          "id": "UPHOLSTERY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "UPHOLSTERY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/UPHOLSTERY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "47549df3216d0de7b918cc94d7320f372ab76da046a6c73fcc738671a5ba5aef",
+            "coveragePixels": 83186
+          },
+          "options": {
+            "U01": {
+              "code": "U01",
+              "label": "Ткань greige · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "272eeed67ffd28be7209e2759b17c72aa16ec4d854f5118acdacc6d15520d72c"
+              }
+            },
+            "U02": {
+              "code": "U02",
+              "label": "Ткань ivory · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "aca15814f9b14a83d2b466aa159951ed292d316a808a2d8f6d7a63b79a74a6ae"
+              }
+            },
+            "U03": {
+              "code": "U03",
+              "label": "Ткань olive taupe · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fd44208e8ca2ac33bf0ddb24eea73a3b75b7fe7fc1d2ff7dd2b4c868160a163b"
+              }
+            }
+          }
+        },
+        "HANDLE": {
+          "id": "HANDLE",
+          "status": "READY",
+          "note": "H0/HR/HB are pixel-registered and extracted only inside two approved bedside-facade ROIs.",
+          "geometries": {
+            "H0": {
+              "label": "No applied handle",
+              "extraction": {
+                "mode": "REGISTERED_APPROVED_FEATHERED_SHAPES",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 260,
+                    "y0": 530,
+                    "x1": 350,
+                    "y1": 600
+                  },
+                  {
+                    "x0": 1295,
+                    "y0": 585,
+                    "x1": 1410,
+                    "y1": 660
+                  }
+                ],
+                "shapes": [
+                  {
+                    "type": "ellipse",
+                    "cx": 307,
+                    "cy": 566,
+                    "rx": 25,
+                    "ry": 27
+                  },
+                  {
+                    "type": "ellipse",
+                    "cx": 1352,
+                    "cy": 622,
+                    "rx": 29,
+                    "ry": 28
+                  }
+                ],
+                "feather": 2.1,
+                "componentSizes": [
+                  [
+                    1325,
+                    65,
+                    49,
+                    49,
+                    47
+                  ],
+                  [
+                    1310
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "cleanupMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_H0_CLEANUP.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "f6e9d0ff7b6532e9816a18904c3917a08f3463fe74dd5178de85e3fe69def2fe",
+                  "coveragePixels": 5953
+                },
+                "cleanupLayer": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/H0_cleanup_layer.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "0f50c0530fa289aa2ee5f4ebce5ceedf691bdef8613a67ca091f85b33595c5da"
+                }
+              },
+              "options": {
+                "HF00": {
+                  "code": "HF00",
+                  "label": "No applied handle",
+                  "enabled": true,
+                  "asset": null
+                }
+              }
+            },
+            "HR": {
+              "label": "Round split-pair",
+              "sourceImage": "14_bedroom_interior.png",
+              "extraction": {
+                "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 280,
+                    "y0": 540,
+                    "x1": 336,
+                    "y1": 594
+                  },
+                  {
+                    "x0": 1322,
+                    "y0": 596,
+                    "x1": 1381,
+                    "y1": 649
+                  }
+                ],
+                "componentSizes": [
+                  [
+                    1231,
+                    47
+                  ],
+                  [
+                    1310
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "fullMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "fecb21b008257f0ab74d089e2cf60b80935e4541dfbafcecf916f5e200504f2d"
+                },
+                "materialMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_MATERIAL.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "3deba466d4d378dcd23b1173ccdbc8fd8ced13913a77a244a3f57a11d6e6c8b1",
+                  "coveragePixels": 2326
+                },
+                "shadowMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_SHADOW.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "62dd53f117613fd2f5453f0cf08d46bb710d50417e74ddbc9ca9002164634f06"
+                }
+              },
+              "options": {
+                "HF01": {
+                  "code": "HF01",
+                  "label": "Нержавеющая сталь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF01.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "f4af8f3fe342f108d5d1dc73f09f10660b594bcb2d41fa5c550a5e870c12603c"
+                  }
+                },
+                "HF02": {
+                  "code": "HF02",
+                  "label": "Нержавеющая сталь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF02.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "947d7afb9f5354d4dcb5164456a7d2748ef2b7c9a20a5fc6123b01811fbe0c6a"
+                  }
+                },
+                "HF03": {
+                  "code": "HF03",
+                  "label": "Нержавеющая сталь · Cloud",
+                  "enabled": false,
+                  "disabled": true,
+                  "note": "Нужен утверждённый физический образец Cloud.",
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF03.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "735d06943ca2055c555ec31178b1cddd8adc0ce29aa0736ea76a555fb53982b9"
+                  }
+                },
+                "HF04": {
+                  "code": "HF04",
+                  "label": "Латунь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF04.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "1010f0d30c4e06e65c7c4c7eac2fd00f93d68b0cf87a35de6411e206c61c45b4"
+                  }
+                },
+                "HF05": {
+                  "code": "HF05",
+                  "label": "Латунь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF05.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "cc1fb8736ee0ebc83152e5c371ad9e6fb5813fc00e321472972e05181fdc9936"
+                  }
+                },
+                "HF06": {
+                  "code": "HF06",
+                  "label": "Латунь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF06.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "fd6a7fe59bdeedcdd204852223926596d09d10c7b4017066a6bfd410f5efa733"
+                  }
+                },
+                "HF07": {
+                  "code": "HF07",
+                  "label": "Медь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF07.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "1b6cde40700a4a72b39576b164b357eb6b46871397bc120adbbaf6bc8d603f26"
+                  }
+                },
+                "HF08": {
+                  "code": "HF08",
+                  "label": "Медь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF08.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "e38fe0369ada3a14a00461f3c3b96d1b595e4985983026c280752fd92a3790fe"
+                  }
+                },
+                "HF09": {
+                  "code": "HF09",
+                  "label": "Медь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF09.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "012dab44a4afd6d544e038c7a7bcbf05ccdf5b3075df9621ec9f5b2e3db1f295"
+                  }
+                }
+              }
+            },
+            "HB": {
+              "label": "Bridge pull",
+              "sourceImage": "work/imagegen/bedroom_interior_handles/14_bedroom_interior_HB_generated.png",
+              "extraction": {
+                "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 270,
+                    "y0": 546,
+                    "x1": 351,
+                    "y1": 591
+                  },
+                  {
+                    "x0": 1306,
+                    "y0": 601,
+                    "x1": 1409,
+                    "y1": 646
+                  }
+                ],
+                "componentSizes": [
+                  [
+                    1082,
+                    198,
+                    126,
+                    60
+                  ],
+                  [
+                    1018
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "fullMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "2ad15a8f9dd20a7b9020c51f297debc11350ef128751cdee8f2468e94fb2edfd"
+                },
+                "materialMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_MATERIAL.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "cbdb6153f01b1fac30685b104cdfd02cf438f943aa3407dcb8654ed5182cdb47",
+                  "coveragePixels": 1410
+                },
+                "shadowMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_SHADOW.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "f5464e853f7a15d81900b3650d1cb2b03eb3855bd36d5d401976eb41cdeb6bc5"
+                }
+              },
+              "options": {
+                "HF01": {
+                  "code": "HF01",
+                  "label": "Нержавеющая сталь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF01.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5521e0bdded74f45cc23480aa3ced998d1019e8c6eeba7ab9d1791c3948ad19a"
+                  }
+                },
+                "HF02": {
+                  "code": "HF02",
+                  "label": "Нержавеющая сталь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF02.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "ab2eec5505957ea7b2b28e2e2145512ea5b1fb5af91672c0025ed44ae2d30372"
+                  }
+                },
+                "HF03": {
+                  "code": "HF03",
+                  "label": "Нержавеющая сталь · Cloud",
+                  "enabled": false,
+                  "disabled": true,
+                  "note": "Нужен утверждённый физический образец Cloud.",
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF03.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "c8c534914646495cfcede3d32551b3daba400ebb9d6a9b3bc6888aa479dd249c"
+                  }
+                },
+                "HF04": {
+                  "code": "HF04",
+                  "label": "Латунь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF04.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "89dc989ed051d98a5a0392dc222e23c81261c1b9d2bbc681270f64d482b5f46d"
+                  }
+                },
+                "HF05": {
+                  "code": "HF05",
+                  "label": "Латунь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF05.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5ead8544747c76b96b1c215f8f1d0664d4f73384dacf42765c638520650d2445"
+                  }
+                },
+                "HF06": {
+                  "code": "HF06",
+                  "label": "Латунь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF06.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "44418316cf661375416459b92a8ac8ecadc0e0fc6e5f0db212a2ec5ab282b171"
+                  }
+                },
+                "HF07": {
+                  "code": "HF07",
+                  "label": "Медь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF07.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "50a964cba44174dddbb8d02d293c9ee94d3912bc23c9ef4e33dd396650485efa"
+                  }
+                },
+                "HF08": {
+                  "code": "HF08",
+                  "label": "Медь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF08.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5e76a3dc187843cf3ac9c23ca9efbf049ea8b329ed489b43504f96a33041535c"
+                  }
+                },
+                "HF09": {
+                  "code": "HF09",
+                  "label": "Медь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF09.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "f5583c02c04a7f7c1724ac213c3240e32b16b218e984d45a28da89f0e69fcd6e"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "zones": {
+        "BODY": {
+          "id": "BODY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "BODY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/BODY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "324bc00b6e28e65b8c84fd6a4452a29d32d75c9fe83cac9748fa9de66e569bb4",
+            "coveragePixels": 151253
+          },
+          "options": {
+            "B01": {
+              "code": "B01",
+              "label": "Орех натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "641f9e8f09f68a01267034c4709157fc76da64bb40c429d126c9eaefb348e29d"
+              }
+            },
+            "B02": {
+              "code": "B02",
+              "label": "Дуб натуральный",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "3fc568133de1446d7da7e1ff486e5b4ece60b6e101f81679e47032f01cea665a"
+              }
+            },
+            "B03": {
+              "code": "B03",
+              "label": "Эмаль белая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fe43d84edccb7c27ee72deeb6aa27ae9a5bcec458b1b956c9cb9794220d595bc"
+              }
+            },
+            "B04": {
+              "code": "B04",
+              "label": "Эмаль оливковая",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "3f214c915146a8e5a4075abe31bdd7d40d075c6f272d7779aab8f28ef52a7cdf"
+              }
+            },
+            "B05": {
+              "code": "B05",
+              "label": "Эмаль чёрная",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/BODY/B05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "08c87755c8a48dcdbea0766604d57dc5b556ce9c879b3ff0fbc2577d94ac6d1f"
+              }
+            }
+          }
+        },
+        "METAL": {
+          "id": "METAL",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "METAL",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/METAL.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ed78658ba3cc0acab4c449c62c79c24f930ff64b1ecb57fcdd645e1c810c2f31",
+            "coveragePixels": 79502
+          },
+          "options": {
+            "M01": {
+              "code": "M01",
+              "label": "Нержавеющая сталь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "35613832a985749349a46db20d90673c04976a4d7cd4db7acf3e4e4d47d15787"
+              }
+            },
+            "M02": {
+              "code": "M02",
+              "label": "Нержавеющая сталь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "7bb122c211c4177ae484458ea1cdf534ecb28919c9c506004aefa83bc33b6e84"
+              }
+            },
+            "M03": {
+              "code": "M03",
+              "label": "Нержавеющая сталь · Cloud",
+              "enabled": false,
+              "disabled": true,
+              "note": "Нужен утверждённый физический образец Cloud.",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "a6badfb05780bee89d90048087407f453f8f74b8618fa10aed3f447763115358"
+              }
+            },
+            "M04": {
+              "code": "M04",
+              "label": "Латунь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M04.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "047503e85b992dfa5c0d56babc7b5f59093c75216b48a9e3916ebd281f86e797"
+              }
+            },
+            "M05": {
+              "code": "M05",
+              "label": "Латунь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M05.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "f7bb724eb22ee6eab09000650a9d20a0b4b5e6cf2cbac0909d755e596c5862da"
+              }
+            },
+            "M06": {
+              "code": "M06",
+              "label": "Латунь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M06.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "64ef7798a755bae144ba50303ff1c1f66d137e20f89fcec885c9429c3c1dfe82"
+              }
+            },
+            "M07": {
+              "code": "M07",
+              "label": "Медь · шлифовка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M07.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "9d37fe30bde9b1f21bb670b40ed57dec5a00678261b17a4b36302a47a3775aaa"
+              }
+            },
+            "M08": {
+              "code": "M08",
+              "label": "Медь · полировка",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M08.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "5011f35a29daa44abc65b3a1b1dff954eeae312d993f70f3633ddeddd99eac7c"
+              }
+            },
+            "M09": {
+              "code": "M09",
+              "label": "Медь · патина",
+              "enabled": true,
+              "disabled": false,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/METAL/M09.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "59fd6a40c7456555224dee8aa2218b22c397caa17cd005527fba681f2742bbb7"
+              }
+            }
+          }
+        },
+        "STONE": {
+          "id": "STONE",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "STONE",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/STONE.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "8f8ffee756283c275103af991dadf208ead5a33e63945915f45375756f554f15",
+            "coveragePixels": 11347
+          },
+          "options": {
+            "S01": {
+              "code": "S01",
+              "label": "Мрамор белый · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/STONE/S01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "4c55a84f5581550837cecd0d4cf7dfb2c81bf62e2fe2c700783ff55a2dd69e93"
+              }
+            },
+            "S02": {
+              "code": "S02",
+              "label": "Мрамор чёрный · 20 мм",
+              "enabled": true,
+              "disabled": false,
+              "thicknessMm": 20,
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/STONE/S02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "30078745d9e6db8d2e752896aaa205fa6f1c7f394f647577cd725450ff813969"
+              }
+            }
+          }
+        },
+        "UPHOLSTERY": {
+          "id": "UPHOLSTERY",
+          "status": "READY",
+          "note": "Детерминированная visual-demo замена в dedicated interior camera.",
+          "library": "UPHOLSTERY",
+          "mask": {
+            "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/UPHOLSTERY.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "47549df3216d0de7b918cc94d7320f372ab76da046a6c73fcc738671a5ba5aef",
+            "coveragePixels": 83186
+          },
+          "options": {
+            "U01": {
+              "code": "U01",
+              "label": "Ткань greige · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U01.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "272eeed67ffd28be7209e2759b17c72aa16ec4d854f5118acdacc6d15520d72c"
+              }
+            },
+            "U02": {
+              "code": "U02",
+              "label": "Ткань ivory · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U02.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "aca15814f9b14a83d2b466aa159951ed292d316a808a2d8f6d7a63b79a74a6ae"
+              }
+            },
+            "U03": {
+              "code": "U03",
+              "label": "Ткань olive taupe · визуальный образец",
+              "enabled": true,
+              "disabled": false,
+              "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+              "asset": {
+                "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/UPHOLSTERY/U03.png",
+                "width": 1536,
+                "height": 1024,
+                "sha256": "fd44208e8ca2ac33bf0ddb24eea73a3b75b7fe7fc1d2ff7dd2b4c868160a163b"
+              }
+            }
+          }
+        },
+        "HANDLE": {
+          "id": "HANDLE",
+          "status": "READY",
+          "note": "H0/HR/HB are pixel-registered and extracted only inside two approved bedside-facade ROIs.",
+          "geometries": {
+            "H0": {
+              "label": "No applied handle",
+              "extraction": {
+                "mode": "REGISTERED_APPROVED_FEATHERED_SHAPES",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 260,
+                    "y0": 530,
+                    "x1": 350,
+                    "y1": 600
+                  },
+                  {
+                    "x0": 1295,
+                    "y0": 585,
+                    "x1": 1410,
+                    "y1": 660
+                  }
+                ],
+                "shapes": [
+                  {
+                    "type": "ellipse",
+                    "cx": 307,
+                    "cy": 566,
+                    "rx": 25,
+                    "ry": 27
+                  },
+                  {
+                    "type": "ellipse",
+                    "cx": 1352,
+                    "cy": 622,
+                    "rx": 29,
+                    "ry": 28
+                  }
+                ],
+                "feather": 2.1,
+                "componentSizes": [
+                  [
+                    1325,
+                    65,
+                    49,
+                    49,
+                    47
+                  ],
+                  [
+                    1310
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "cleanupMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_H0_CLEANUP.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "f6e9d0ff7b6532e9816a18904c3917a08f3463fe74dd5178de85e3fe69def2fe",
+                  "coveragePixels": 5953
+                },
+                "cleanupLayer": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/H0_cleanup_layer.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "0f50c0530fa289aa2ee5f4ebce5ceedf691bdef8613a67ca091f85b33595c5da"
+                }
+              },
+              "options": {
+                "HF00": {
+                  "code": "HF00",
+                  "label": "No applied handle",
+                  "enabled": true,
+                  "asset": null
+                }
+              }
+            },
+            "HR": {
+              "label": "Round split-pair",
+              "sourceImage": "14_bedroom_interior.png",
+              "extraction": {
+                "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 280,
+                    "y0": 540,
+                    "x1": 336,
+                    "y1": 594
+                  },
+                  {
+                    "x0": 1322,
+                    "y0": 596,
+                    "x1": 1381,
+                    "y1": 649
+                  }
+                ],
+                "componentSizes": [
+                  [
+                    1231,
+                    47
+                  ],
+                  [
+                    1310
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "fullMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "fecb21b008257f0ab74d089e2cf60b80935e4541dfbafcecf916f5e200504f2d"
+                },
+                "materialMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_MATERIAL.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "3deba466d4d378dcd23b1173ccdbc8fd8ced13913a77a244a3f57a11d6e6c8b1",
+                  "coveragePixels": 2326
+                },
+                "shadowMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HR_SHADOW.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "62dd53f117613fd2f5453f0cf08d46bb710d50417e74ddbc9ca9002164634f06"
+                }
+              },
+              "options": {
+                "HF01": {
+                  "code": "HF01",
+                  "label": "Нержавеющая сталь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF01.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "f4af8f3fe342f108d5d1dc73f09f10660b594bcb2d41fa5c550a5e870c12603c"
+                  }
+                },
+                "HF02": {
+                  "code": "HF02",
+                  "label": "Нержавеющая сталь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF02.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "947d7afb9f5354d4dcb5164456a7d2748ef2b7c9a20a5fc6123b01811fbe0c6a"
+                  }
+                },
+                "HF03": {
+                  "code": "HF03",
+                  "label": "Нержавеющая сталь · Cloud",
+                  "enabled": false,
+                  "disabled": true,
+                  "note": "Нужен утверждённый физический образец Cloud.",
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF03.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "735d06943ca2055c555ec31178b1cddd8adc0ce29aa0736ea76a555fb53982b9"
+                  }
+                },
+                "HF04": {
+                  "code": "HF04",
+                  "label": "Латунь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF04.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "1010f0d30c4e06e65c7c4c7eac2fd00f93d68b0cf87a35de6411e206c61c45b4"
+                  }
+                },
+                "HF05": {
+                  "code": "HF05",
+                  "label": "Латунь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF05.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "cc1fb8736ee0ebc83152e5c371ad9e6fb5813fc00e321472972e05181fdc9936"
+                  }
+                },
+                "HF06": {
+                  "code": "HF06",
+                  "label": "Латунь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF06.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "fd6a7fe59bdeedcdd204852223926596d09d10c7b4017066a6bfd410f5efa733"
+                  }
+                },
+                "HF07": {
+                  "code": "HF07",
+                  "label": "Медь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF07.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "1b6cde40700a4a72b39576b164b357eb6b46871397bc120adbbaf6bc8d603f26"
+                  }
+                },
+                "HF08": {
+                  "code": "HF08",
+                  "label": "Медь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF08.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "e38fe0369ada3a14a00461f3c3b96d1b595e4985983026c280752fd92a3790fe"
+                  }
+                },
+                "HF09": {
+                  "code": "HF09",
+                  "label": "Медь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HR/HF09.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "012dab44a4afd6d544e038c7a7bcbf05ccdf5b3075df9621ec9f5b2e3db1f295"
+                  }
+                }
+              }
+            },
+            "HB": {
+              "label": "Bridge pull",
+              "sourceImage": "work/imagegen/bedroom_interior_handles/14_bedroom_interior_HB_generated.png",
+              "extraction": {
+                "mode": "REGISTERED_LOCAL_CONNECTED_DIFFERENCE",
+                "threshold": 12,
+                "rois": [
+                  {
+                    "x0": 270,
+                    "y0": 546,
+                    "x1": 351,
+                    "y1": 591
+                  },
+                  {
+                    "x0": 1306,
+                    "y0": 601,
+                    "x1": 1409,
+                    "y1": 646
+                  }
+                ],
+                "componentSizes": [
+                  [
+                    1082,
+                    198,
+                    126,
+                    60
+                  ],
+                  [
+                    1018
+                  ]
+                ],
+                "outsideRoisChangedPixels": 0,
+                "fullMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "2ad15a8f9dd20a7b9020c51f297debc11350ef128751cdee8f2468e94fb2edfd"
+                },
+                "materialMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_MATERIAL.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "cbdb6153f01b1fac30685b104cdfd02cf438f943aa3407dcb8654ed5182cdb47",
+                  "coveragePixels": 1410
+                },
+                "shadowMask": {
+                  "src": "scenes/SCN-INTERIOR-BEDROOM-01/masks/HANDLE_HB_SHADOW.png",
+                  "width": 1536,
+                  "height": 1024,
+                  "sha256": "f5464e853f7a15d81900b3650d1cb2b03eb3855bd36d5d401976eb41cdeb6bc5"
+                }
+              },
+              "options": {
+                "HF01": {
+                  "code": "HF01",
+                  "label": "Нержавеющая сталь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF01.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5521e0bdded74f45cc23480aa3ced998d1019e8c6eeba7ab9d1791c3948ad19a"
+                  }
+                },
+                "HF02": {
+                  "code": "HF02",
+                  "label": "Нержавеющая сталь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF02.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "ab2eec5505957ea7b2b28e2e2145512ea5b1fb5af91672c0025ed44ae2d30372"
+                  }
+                },
+                "HF03": {
+                  "code": "HF03",
+                  "label": "Нержавеющая сталь · Cloud",
+                  "enabled": false,
+                  "disabled": true,
+                  "note": "Нужен утверждённый физический образец Cloud.",
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF03.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "c8c534914646495cfcede3d32551b3daba400ebb9d6a9b3bc6888aa479dd249c"
+                  }
+                },
+                "HF04": {
+                  "code": "HF04",
+                  "label": "Латунь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF04.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "89dc989ed051d98a5a0392dc222e23c81261c1b9d2bbc681270f64d482b5f46d"
+                  }
+                },
+                "HF05": {
+                  "code": "HF05",
+                  "label": "Латунь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF05.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5ead8544747c76b96b1c215f8f1d0664d4f73384dacf42765c638520650d2445"
+                  }
+                },
+                "HF06": {
+                  "code": "HF06",
+                  "label": "Латунь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF06.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "44418316cf661375416459b92a8ac8ecadc0e0fc6e5f0db212a2ec5ab282b171"
+                  }
+                },
+                "HF07": {
+                  "code": "HF07",
+                  "label": "Медь · шлифовка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF07.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "50a964cba44174dddbb8d02d293c9ee94d3912bc23c9ef4e33dd396650485efa"
+                  }
+                },
+                "HF08": {
+                  "code": "HF08",
+                  "label": "Медь · полировка",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF08.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "5e76a3dc187843cf3ac9c23ca9efbf049ea8b329ed489b43504f96a33041535c"
+                  }
+                },
+                "HF09": {
+                  "code": "HF09",
+                  "label": "Медь · патина",
+                  "enabled": true,
+                  "disabled": false,
+                  "asset": {
+                    "src": "scenes/SCN-INTERIOR-BEDROOM-01/zones/HANDLE/HB/HF09.png",
+                    "width": 1536,
+                    "height": 1024,
+                    "sha256": "f5583c02c04a7f7c1724ac213c3240e32b16b218e984d45a28da89f0e69fcd6e"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaults": {
+        "body": "B01",
+        "metal": "M06",
+        "stone": "S02",
+        "upholstery": "U01",
+        "handleGeometry": "HR",
+        "handleFinish": "HF06"
+      },
+      "presets": [
+        {
+          "id": "P01",
+          "name": "Signature Patina",
+          "body": "B01",
+          "metal": "M06",
+          "stone": "S02",
+          "upholstery": "U01",
+          "handleGeometry": "HR",
+          "handleFinish": "HF06"
+        },
+        {
+          "id": "P04",
+          "name": "Light Oak Steel",
+          "body": "B02",
+          "metal": "M01",
+          "stone": "S01",
+          "upholstery": "U02",
+          "handleGeometry": "HB",
+          "handleFinish": "HF01"
+        },
+        {
+          "id": "P11",
+          "name": "Black Brass",
+          "body": "B05",
+          "metal": "M05",
+          "stone": "S01",
+          "upholstery": "U03",
+          "handleGeometry": "H0",
+          "handleFinish": "HF00"
+        }
+      ],
+      "qa": {
+        "masksOverlay": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/masks_overlay.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "63692efe47707f9d4b7f7a9afe65ca0f091a31bdace1572adacef445a768f028"
+        },
+        "P01": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/P01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "b81cf71120b0fa36b0348e78b1a68b58193b0b0796c0e330b154309148b161eb"
+        },
+        "P04": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/P04.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "fe5f219ba7c47bdb08ee8441d5679a6eb46d969c4232030e432676c7303a93e7"
+        },
+        "P11": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/P11.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "f28846645a8e736d6dcc6f42edc86eac2d02d268fc62125b8ba130d8564582b9"
+        },
+        "QA_CONTRAST": {
+          "src": "scenes/SCN-INTERIOR-BEDROOM-01/qa/QA_CONTRAST.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "8aeb8d3566ed7d659f412753fc213c0d2884cb29996c9bf8b7f8c5e054cac4f3"
+        }
+      }
+    }
+  },
+  "optionGroups": {
+    "BODY": {
+      "id": "BODY",
+      "status": "READY",
+      "note": "Детерминированная визуальная замена отделки по зарегистрированной image-space mask.",
+      "library": "BODY",
+      "mask": {
+        "src": "products/AUR-BED-01/SCN-PRODUCT-01/masks/BODY.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "10baf54e5b4c363766f2b4b0f67e014267718b5b737d7a74bfd85e46730776e9",
+        "coveragePixels": 130560
+      },
+      "options": {
+        "B01": {
+          "code": "B01",
+          "label": "Орех натуральный",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/BODY/B01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "97dae3dc03de1e4c9f0825c31bdeebf05d865b876876f7929b0c52a6f1b02d5b"
+          }
+        },
+        "B02": {
+          "code": "B02",
+          "label": "Дуб натуральный",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/BODY/B02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "af0880abcfe2ec3ff6c585fe83407bdf5785350bba74621ce669bc85fd363093"
+          }
+        },
+        "B03": {
+          "code": "B03",
+          "label": "Эмаль белая",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/BODY/B03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "853315556f707e9a4133809ede49a137d4e49f11a6e381254551c1b8e4dc064f"
+          }
+        },
+        "B04": {
+          "code": "B04",
+          "label": "Эмаль оливковая",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/BODY/B04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f4ca763f1a20fe27c0706acbc63dd5d7069b12ee5d66028271e90b6544ce226c"
+          }
+        },
+        "B05": {
+          "code": "B05",
+          "label": "Эмаль чёрная",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/BODY/B05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c620fff6f7af8e166b99ac5761fd2e1c288423b05e07da87e8902cbb305f31b4"
+          }
+        }
+      }
+    },
+    "METAL": {
+      "id": "METAL",
+      "status": "READY",
+      "note": "Детерминированная визуальная замена отделки по зарегистрированной image-space mask.",
+      "library": "METAL",
+      "mask": {
+        "src": "products/AUR-BED-01/SCN-PRODUCT-01/masks/METAL.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "705127d926ac907077a319915729e0b5e7634b1f6883769afa899940e3a40c0a",
+        "coveragePixels": 111193
+      },
+      "options": {
+        "M01": {
+          "code": "M01",
+          "label": "Нержавеющая сталь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "915834a366e20e5ba81e1e48db11fae4c61e672944a75264db8e901e3bab45b7"
+          }
+        },
+        "M02": {
+          "code": "M02",
+          "label": "Нержавеющая сталь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "98dd7e377a560427458ff8b905a45dd2435781f92df7d95df850066147bc15c1"
+          }
+        },
+        "M03": {
+          "code": "M03",
+          "label": "Нержавеющая сталь · Cloud",
+          "enabled": false,
+          "disabled": true,
+          "note": "Нужен утверждённый физический образец Cloud.",
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c70b00b1c0362d9b02432f2dbd88e2e3356f59179ab611bbb6a861d8698c9da1"
+          }
+        },
+        "M04": {
+          "code": "M04",
+          "label": "Латунь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M04.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ae49a5fadb63223d177909833e60bd781933d5c159da986e15723253fd975170"
+          }
+        },
+        "M05": {
+          "code": "M05",
+          "label": "Латунь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M05.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "58f2d024793cd0ea1ca17fe8f71a42d98fc921145c9b490dc259085e6dae9385"
+          }
+        },
+        "M06": {
+          "code": "M06",
+          "label": "Латунь · патина",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M06.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "7bd54e8454076d52c18b6e0fead35f261af6ed25ce9d6b093560b89021cc9eca"
+          }
+        },
+        "M07": {
+          "code": "M07",
+          "label": "Медь · шлифовка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M07.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "6dda530be2c5dd404b6e93d4badafc03de9588618e7fb71a401eba1cfa9a34a7"
+          }
+        },
+        "M08": {
+          "code": "M08",
+          "label": "Медь · полировка",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M08.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3b51fca6fcc346d2a3d0ab9ae3d8716e8eabb79c5abc47167d757745d897165a"
+          }
+        },
+        "M09": {
+          "code": "M09",
+          "label": "Медь · патина",
+          "enabled": true,
+          "disabled": false,
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/METAL/M09.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "cf08dae6fcdaabc87cdb2886bbf998e4945dde0cf184ef000bff066174656fb1"
+          }
+        }
+      }
+    },
+    "UPHOLSTERY": {
+      "id": "UPHOLSTERY",
+      "status": "READY",
+      "note": "U01–U03 — визуальные образцы; ткань и физические swatches не утверждены.",
+      "library": "UPHOLSTERY",
+      "mask": {
+        "src": "products/AUR-BED-01/SCN-PRODUCT-01/masks/UPHOLSTERY.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "f8dc8a411577b4fe87f687c24cf56380c00c36888238b0e7675cbf72c532d17b",
+        "coveragePixels": 129024
+      },
+      "options": {
+        "U01": {
+          "code": "U01",
+          "label": "Ткань greige · визуальный образец",
+          "enabled": true,
+          "disabled": false,
+          "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/UPHOLSTERY/U01.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "9e87e487d8c30572dc6af9bb990f790d98640c5171c57ceccdba98cae5d9166a"
+          }
+        },
+        "U02": {
+          "code": "U02",
+          "label": "Ткань ivory · визуальный образец",
+          "enabled": true,
+          "disabled": false,
+          "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/UPHOLSTERY/U02.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "70d64279ee5d73043518ea7db591b356290565d04580510e741eeac5900d3843"
+          }
+        },
+        "U03": {
+          "code": "U03",
+          "label": "Ткань olive taupe · визуальный образец",
+          "enabled": true,
+          "disabled": false,
+          "approval": "VISUAL_SAMPLE_NOT_APPROVED",
+          "asset": {
+            "src": "products/AUR-BED-01/SCN-PRODUCT-01/zones/UPHOLSTERY/U03.png",
+            "width": 1536,
+            "height": 1024,
+            "sha256": "5d0d11a0cc8310fbf5c2089aa3c7f99171e26d6246e1f17a6ea063a5575bf5e3"
+          }
+        }
+      }
+    },
+    "STONE": {
+      "id": "STONE",
+      "status": "N_A",
+      "note": "Камень в конструкции кровати отсутствует."
+    },
+    "HANDLE": {
+      "id": "HANDLE",
+      "status": "N_A",
+      "note": "Накладные ручки отсутствуют."
+    }
+  },
+  "defaults": {
+    "body": "B01",
+    "metal": "M06",
+    "upholstery": "U01"
+  },
+  "presets": [
+    {
+      "id": "P01",
+      "name": "Signature Patina",
+      "body": "B01",
+      "metal": "M06",
+      "upholstery": "U01"
+    },
+    {
+      "id": "P04",
+      "name": "Light Oak Steel",
+      "body": "B02",
+      "metal": "M01",
+      "upholstery": "U02"
+    },
+    {
+      "id": "P11",
+      "name": "Black Brass",
+      "body": "B05",
+      "metal": "M05",
+      "upholstery": "U03"
+    }
+  ],
+  "blockers": [
+    "U01–U03 являются визуальными образцами; коллекция ткани не утверждена.",
+    "Нет отдельного интерьерного кадра кровати."
+  ],
+  "qa": {
+    "masksOverlay": {
+      "src": "products/AUR-BED-01/SCN-PRODUCT-01/qa/masks_overlay.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "97231644714d2f3bdfbbccb6db3d9ea96dc2a2d8b1bd6aa104de7bda2be3483b"
+    },
+    "P01": {
+      "src": "products/AUR-BED-01/SCN-PRODUCT-01/qa/P01.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "fcd468185980ec19a1e9c69ea5a28b3955314b8c1599fdc9fe24ca05647b6a12"
+    },
+    "P04": {
+      "src": "products/AUR-BED-01/SCN-PRODUCT-01/qa/P04.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4b898a5fcad23f0eafbf413cc38e88357aa3ef93e6315cc63955a50d7e437c37"
+    },
+    "P11": {
+      "src": "products/AUR-BED-01/SCN-PRODUCT-01/qa/P11.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8a75b437dbccbcc33bf7ea6f833f0983fe73cda509cf0132052a911922966ee2"
+    },
+    "QA_CONTRAST": {
+      "src": "products/AUR-BED-01/SCN-PRODUCT-01/qa/QA_CONTRAST.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c53efcb202bbd7296dbc8b28b9ef5ee29a3f0ac832dec886c0dabb095cd0aebf"
+    }
+  }
+}
