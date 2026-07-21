@@ -238,3 +238,5 @@ window.addEventListener('message', (event) => {
 8. Проверить прямую URL-ссылку, reset, share, compare и embed event.
 
 Требования к встраиванию описаны в [INTEGRATION_TZ.md](./INTEGRATION_TZ.md), публикация и rollback — в [DEPLOYMENT.md](./DEPLOYMENT.md), фактическая приёмка текущего выпуска — в [RELEASE_ACCEPTANCE_2026-07-21_SITE_R7.md](./RELEASE_ACCEPTANCE_2026-07-21_SITE_R7.md).
+#   A U R B R U N E  
+ 
